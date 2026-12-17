@@ -14,7 +14,8 @@
       "items": [
         {
           "h3": "Impersonated Contact or Payment Account",
-          "content": "The public contact for this site is Mr. Liang Dongrong via WeChat NSDG521 and liangdongrong@gmail.com. Pause if someone uses the team name while changing the contact or payment account without confirmation through the published channel."
+          "content": "The public contact for this site is Mr. Liang Dongrong via WeChat NSDG521 and liangdongrong@gmail.com. Pause if someone uses the team name while changing the contact or payment account without confirmation through the published channel.",
+          "contextLink": {"url":"/en/sheng-ji-celebrity-cases/","text":"Check celebrity stories about Sheng Ji","after":" for original sources before relying on them."}
         },
         {
           "h3": "Unclear Process or Delivery",

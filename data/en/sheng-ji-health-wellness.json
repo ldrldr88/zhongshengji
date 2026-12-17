@@ -2,8 +2,8 @@
   "slug": "sheng-ji-health-wellness",
   "slugZhHans": "jiankang-tiaoli-zhong-sheng-ji",
   "slugZhHant": "jiankang-tiaoli-zhong-sheng-ji",
-  "metaTitle": "Sheng Ji and Health: Traditional Language, Medical Limits & Safety",
-  "metaDescription": "Sheng Ji and Health is a traditional cultural topic, not evidence of a medical effect. Review healthcare limits, biological-sample safety and practical booking checks.",
+  "metaTitle": "Sheng Ji and Health: Cultural Beliefs and Safety",
+  "metaDescription": "Understand how Sheng Ji is discussed in traditional culture, the limits of health claims, and what to check before booking.",
   "metaKeywords": "sheng ji health,longevity ritual,health fortune,traditional wellness taoism",
   "h1": "Sheng Ji and Health: Traditional Interpretation Does Not Replace Healthcare",
   "heroSub": "Seek care first · No treatment, longevity or risk-reduction guarantee",
@@ -14,7 +14,8 @@
       "items": [
         {
           "h3": "Longevity, protection and vitality are cultural terms",
-          "content": "They describe belief, intention or symbolic interpretation. They do not establish longer life, lower disease risk, changed test results or fertility outcomes."
+          "content": "They describe belief, intention or symbolic interpretation. They do not establish longer life, lower disease risk, changed test results or fertility outcomes.",
+          "contextLink": {"url":"/en/sheng-ji-longevity-tomb/","text":"Read about traditional longevity and protection claims","after":" and the limits of those claims."}
         },
         {
           "h3": "This service is not healthcare",

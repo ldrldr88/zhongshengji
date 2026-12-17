@@ -94,7 +94,7 @@
       <h2>{{this.h2}}</h2>
       {{#each this.items}}
       <h3>{{this.h3}}</h3>
-      <p>{{this.content}}</p>
+      <p>{{this.content}}{{#with this.contextLink}} <a href="{{url}}">{{text}}</a>{{after}}{{/with}}</p>
       {{/each}}
     </section>
     {{/each}}
