@@ -40,15 +40,15 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "关于我们·兹心阁历史与客户评价",
-    "description": "台湾兹心阁开运会馆官方介绍视频，包含林志萦大师30年历史与真实客户评价",
+    "name": "关于我们：兹心阁开运会馆历史与客户真实评价",
+    "description": "本页整理兹心阁的公开历史、传承介绍、服务团队和客户评价，方便访客把机构自述与可核实资料分开查看。",
     "thumbnailUrl": "https://img.youtube.com/vi/xgMzy-DN2Bg/maxresdefault.jpg",
     "uploadDate": "2021-07-08T05:17:01-07:00",
     "embedUrl": "https://www.youtube.com/embed/xgMzy-DN2Bg",
     "url": "https://www.youtube.com/watch?v=xgMzy-DN2Bg",
     "inLanguage": "zh-TW",
     "duration": "PT3M47S",
-    "dateModified": "2026-09-22"
+    "dateModified": "2026-12-17"
   },
   "contentSummary": "本页整理兹心阁的公开历史、传承介绍、服务团队和客户评价，方便访客把机构自述与可核实资料分开查看。",
   "keyPoints": [
@@ -69,12 +69,12 @@
   ],
   "faqItems": [
     {
-      "question": "这段视频主要帮助我判断什么？",
-      "answer": "本页整理兹心阁的公开历史、传承介绍、服务团队和客户评价，方便访客把机构自述与可核实资料分开查看。"
+      "question": "谁负责预约，谁负责仪式？",
+      "answer": "梁东荣先生负责咨询和预约沟通。台湾的仪式由林老师团队安排，具体主持人和日期应在预约前确认。"
     },
     {
-      "question": "咨询前应该重点核实什么？",
-      "answer": "建议先核实机构历史和人员身份应能通过持续公开记录相互印证；同时确认客户评价属于个人经历，不能代表所有人的结果。涉及个人体验的说法不代表任何结果保证。"
+      "question": "如何理解视频中的客户评价？",
+      "answer": "评价描述的是个人体验。核实服务时，可要求查看与自己方案对应的流程、场地和交付范围。"
     }
   ]
 }

@@ -2,62 +2,66 @@
   "slug": "sheng-ji-taboos-precautions",
   "slugZhHans": "zhong-sheng-ji-jinji-zhuyishi",
   "slugZhHant": "zhong-sheng-ji-jinji-zhuyishi",
-  "metaTitle": "Sheng Ji Taboos & Precautions: 5 Rules",
+  "metaTitle": "Sheng Ji Taboos: Five Customs and Practical Precautions",
   "metaDescription": "Review key Sheng Ji taboos after the ritual, including secrecy, personal conduct, effort, risk avoidance and ritual stacking.",
   "metaKeywords": "Sheng Ji taboos, Sheng Ji precautions, living tomb rules, Sheng Ji side effects, Sheng Ji what to avoid",
-  "h1": "Sheng Ji Taboos & Precautions: 5 Essential Rules to Follow After the Ceremony",
-  "heroSub": "Authentic Taoist Sheng Ji has no negative side effects — but it does have clear behavioural requirements that protect and sustain the ritual's effectiveness",
+  "h1": "Five traditional Sheng Ji customs and what they mean",
+  "heroSub": "Five traditional customs, how to interpret them and what to check before taking part.",
   "showPrice": true,
   "sections": [
     {
       "h2": "Does Sheng Ji Have Side Effects?",
       "items": [
         {
-          "h3": "No Negative Side Effects on the Client When Performed Correctly",
-          "content": "Authentic Taoist Sheng Ji draws upon the positive earth qi of a genuine dragon vein, and has no negative effects on the client's health, wealth or lifespan. The earth qi used is the natural energy of the dragon vein — it is not 'borrowed' from family members or descendants. No negative impact on family members, children or other people is created by performing Sheng Ji.",
-          "contextLink": {"url":"/en/sheng-ji-longevity-tomb/","text":"The guide to traditional longevity and protection claims","after":" explains the limits of health-related interpretations."}
+          "h3": "What risks should I consider?",
+          "content": "Consider cost, privacy, the handling of personal items and pressure to pay additional fees. Traditional accounts cannot establish that a service is risk-free.",
+          "contextLink": {
+            "url": "/en/sheng-ji-longevity-tomb/",
+            "text": "The guide to traditional longevity and protection claims",
+            "after": " explains the limits of health-related interpretations."
+          }
         },
         {
-          "h3": "Sheng Ji Does Not Affect Your Descendants' Fortune",
-          "content": "One of the most common misconceptions about Sheng Ji is that it 'borrows' fortune from one's descendants to improve the client's own luck. Master Lin categorically clarifies: the dragon vein's earth qi benefits only the client themselves. It is natural energy, not a finite resource being transferred from anyone else."
+          "h3": "What about other family members?",
+          "content": "There is no basis for a promise about a relative’s future. Ask for consent before sharing any information about another person."
         }
       ]
     },
     {
-      "h2": "The 5 Most Important Taboos After Sheng Ji",
+      "h2": "Five customs in the provider’s account",
       "items": [
         {
-          "h3": "Taboo 1: Absolutely No Illegal or Immoral Conduct",
-          "content": "This is the most critical rule, without exception. Sheng Ji channels righteous earth qi — and righteous energy is incompatible with wrongdoing. If a client engages in illegal activity, fraud, or serious ethical violations after Sheng Ji, the dragon vein's positive qi will gradually withdraw. In more serious cases, the void left by the departing qi can be filled by negative energies, leaving the client in a worse position than before the ritual."
+          "h3": "1. Personal conduct",
+          "content": "The teaching emphasises honest conduct and responsibility. Claims about supernatural rewards or penalties are matters of belief."
         },
         {
-          "h3": "Taboo 2: Keep the Ritual Private",
-          "content": "Sheng Ji is a personal destiny matter and should not be casually disclosed to others. Sceptical reactions from others can interfere with the client's psychological receptivity to the ritual's effects. In Taoist tradition, keeping destiny-enhancement matters low-key is standard practice for sustaining their potency."
+          "h3": "2. Privacy",
+          "content": "Some participants prefer to keep a ceremony private. You can still seek independent advice or discuss a quote with someone you trust."
         },
         {
-          "h3": "Taboo 3: Active Effort Is Required — Sheng Ji Is Not a Substitute for Action",
-          "content": "The provider teaches that personal effort should continue after the ritual. Claims that dragon-vein qi amplifies effort or lowers the threshold for success are traditional interpretations, not verified outcomes. Career, financial and personal results still depend on real actions and conditions."
+          "h3": "3. Personal effort",
+          "content": "A ceremony does not replace practical work, study or communication. A change after a ceremony does not establish cause and effect."
         },
         {
-          "h3": "Taboo 4: Do Not Stack Other Major Rituals During the Sheng Ji Period",
-          "content": "It is not advisable to perform other large-scale destiny-altering rituals simultaneously with an active Sheng Ji period. Energies from different systems can interfere with each other. Small personal items (crystals, blessed jewellery) are generally fine; contact the agent if you are uncertain about a specific practice."
+          "h3": "4. Combining rituals",
+          "content": "Some practitioners prefer to keep rituals separate. If you are offered additional ceremonies, ask why they are proposed, what they cost and whether they are optional."
         },
         {
-          "h3": "Taboo 5: Avoid Extreme Risks During the Initial Bonding Period",
-          "content": "There is no medically or independently verified bonding period after the ceremony. Avoid high-stakes gambling and irreversible decisions based on ordinary financial and personal risk, not a claimed energy timetable."
+          "h3": "5. Risk and timing",
+          "content": "There is no verified timetable for a change in fortune. Avoid making decisions based on a promised date or claims that a ceremony will protect you from loss."
         }
       ]
     },
     {
-      "h2": "Who Should Not Do Sheng Ji",
+      "h2": "When to pause",
       "items": [
         {
-          "h3": "People With Consistently Unethical Intentions",
-          "content": "Sheng Ji channels righteous earth qi, which is fundamentally incompatible with those who intend to use improved fortune for unethical purposes. The ritual simply will not produce the desired effects in such cases, and may produce the reverse."
+          "h3": "Pressure to pay",
+          "content": "Take time to review the conditions if anyone suggests that a delay will cause harm or that you must buy an extra service."
         },
         {
-          "h3": "What About Stolen Sheng Ji — Placing Items Without Land Owner Consent?",
-          "content": "Placing Sheng Ji items on land without the owner's permission is called 'stolen Sheng Ji'. This results in three consequences: no energetic bonding occurs because the dragon vein has not consented to the connection; a spiritual backlash occurs according to Taoist principles, harming the perpetrator's own fortune; and there may be legal consequences for trespassing on private property. Any service provider claiming to offer 'stolen Sheng Ji' is operating a scam."
+          "h3": "Unclear permission to use the site",
+          "content": "Ask for evidence of permission to use the location and a written explanation of what happens if access changes."
         }
       ]
     }
@@ -65,9 +69,8 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Sheng Ji Taboos & Precautions: 5 Essential Rules to Follow After the Ceremony",
-    "datePublished": "2026-01-01",
-    "dateModified": "2026-09-28",
+    "headline": "Five traditional Sheng Ji customs and what they mean",
+    "dateModified": "2026-12-17",
     "inLanguage": "en",
     "author": {
       "@type": "Person",

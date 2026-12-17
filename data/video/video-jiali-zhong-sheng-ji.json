@@ -1,10 +1,10 @@
 {
   "slug": "video-jiali-zhong-sheng-ji",
   "pageTag": "种生基疑问解答视频",
-  "metaTitle": "在家里可以种生基吗？为什么必须要在真龙正穴·林家驊老师视频解答",
+  "metaTitle": "在家里可以种生基吗？传统仪式如何看待选址 · 林家驊老师视频解答",
   "metaDescription": "本页讨论为什么相关服务强调特定地点和完整流程，以及“在家自己做”这类说法需要核实哪些条件。页面含视频、文字要点与相关资料。微信NSDG521。",
   "metaKeywords": "在家种生基,种生基可以自己做吗,种生基必须龙穴",
-  "h1": "在家里可以种生基吗？为什么必须要在真龙正穴",
+  "h1": "在家里可以种生基吗？传统仪式如何看待选址",
   "heroSub": "林家驊老师亲自视频解答 · 台湾兹心阁开运会馆官方内容 · 微信NSDG521",
   "mainVideoId": "xv0dvTS-xkc",
   "chapters": null,
@@ -13,15 +13,15 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "在家里可以种生基吗？为什么必须要在真龙正穴",
-    "description": "在家里不可以做种生基。种生基效力来自两个不可替代的条件：正统道家法师传承资质和真龙正穴地脉之气，缺一不可。林家驊老师解释原因。微信NSDG521。",
+    "name": "在家里可以种生基吗？传统仪式如何看待选址",
+    "description": "本页讨论为什么相关服务强调特定地点和完整流程，以及“在家自己做”这类说法需要核实哪些条件。",
     "thumbnailUrl": "https://img.youtube.com/vi/xv0dvTS-xkc/maxresdefault.jpg",
     "uploadDate": "2024-04-30T16:44:22-07:00",
     "embedUrl": "https://www.youtube.com/embed/xv0dvTS-xkc",
     "url": "https://www.youtube.com/watch?v=xv0dvTS-xkc",
     "inLanguage": "zh-TW",
     "duration": "PT1M30S",
-    "dateModified": "2026-09-20"
+    "dateModified": "2026-12-17"
   },
   "contentSummary": "本页讨论为什么相关服务强调特定地点和完整流程，以及“在家自己做”这类说法需要核实哪些条件。",
   "keyPoints": [
@@ -42,12 +42,12 @@
   ],
   "faqItems": [
     {
-      "question": "这段视频主要帮助我判断什么？",
-      "answer": "本页讨论为什么相关服务强调特定地点和完整流程，以及“在家自己做”这类说法需要核实哪些条件。"
+      "question": "在家祈愿和远程参加有什么区别？",
+      "answer": "在家祈愿是个人安排。本站的远程参与指本人无需赴台，团队仍在约定场地举行仪式。"
     },
     {
-      "question": "咨询前应该重点核实什么？",
-      "answer": "建议先核实家中布置与正式服务所称的地点、仪式不是同一概念；同时确认任何远程或简化方案都应说明实际执行地点和记录方式。涉及个人体验的说法不代表任何结果保证。"
+      "question": "哪种方案可以远程参与？",
+      "answer": "势能突破计划的服务期限为5年，无需本人赴台。终身势能布局需本人赴台，行程请事先确认。"
     }
   ]
 }

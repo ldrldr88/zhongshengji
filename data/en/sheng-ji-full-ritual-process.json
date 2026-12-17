@@ -6,7 +6,7 @@
   "metaDescription": "See how the two-day Sheng Ji ritual is organized, from the first day’s ceremony to placement at the Taiwan site, and what the video record documents.",
   "metaKeywords": "sheng ji ritual,sheng ji ceremony,sheng ji process,life base ritual,taoist ceremony taiwan",
   "h1": "The Complete Two-Day Sheng Ji Ritual: Every Step Has a Purpose",
-  "heroSub": "From summoning the deities to sealing the treasure vessel in the dragon vein — the full authentic Lushan-lineage ceremony, openly documented and impossible to counterfeit",
+  "heroSub": "A guide to the two days of the ceremony, from the opening rites at the hall to the placement of the ceremonial box at the site.",
   "showPrice": true,
   "sections": [
     {
@@ -15,7 +15,11 @@
         {
           "h3": "Opening at the astrologically chosen hour",
           "content": "The ceremony begins at a time selected through the traditional Seven Governors and Four Remainders calendar. Practitioners regard timing as part of the ritual, but this cultural interpretation does not establish or guarantee a result or response time.",
-          "contextLink": {"url":"/en/sheng-ji-vs-feng-shui/","text":"The comparison with traditional Yin Zhai Feng Shui","after":" explains how these practices differ in purpose and whom they are for."}
+          "contextLink": {
+            "url": "/en/sheng-ji-vs-feng-shui/",
+            "text": "The comparison with traditional Yin Zhai Feng Shui",
+            "after": " explains how these practices differ in purpose and whom they are for."
+          }
         },
         {
           "h3": "Memorial documents and the Seven-Star Lamps",
@@ -70,7 +74,7 @@
     ],
     "headline": "Sheng Ji Complete Two-Day Ritual: Every Step and Its Purpose Explained",
     "datePublished": "2026-07-07",
-    "dateModified": "2026-09-29",
+    "dateModified": "2026-12-17",
     "author": {
       "@type": "Person",
       "name": "Liang Dongrong",

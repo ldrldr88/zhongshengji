@@ -15,7 +15,11 @@
         {
           "h3": "Impersonated Contact or Payment Account",
           "content": "The public contact for this site is Mr. Liang Dongrong via WeChat NSDG521 and liangdongrong@gmail.com. Pause if someone uses the team name while changing the contact or payment account without confirmation through the published channel.",
-          "contextLink": {"url":"/en/sheng-ji-celebrity-cases/","text":"Check celebrity stories about Sheng Ji","after":" for original sources before relying on them."}
+          "contextLink": {
+            "url": "/en/sheng-ji-celebrity-cases/",
+            "text": "Check celebrity stories about Sheng Ji",
+            "after": " for original sources before relying on them."
+          }
         },
         {
           "h3": "Unclear Process or Delivery",
@@ -36,7 +40,12 @@
         },
         {
           "h3": "2. Confirm the Actual Service Arrangement",
-          "content": "Confirm who coordinates the service, where it is carried out, whether travel to Taiwan is required, the expected schedule, service term and plot arrangement."
+          "content": "Confirm who coordinates the service, where it is carried out, whether travel to Taiwan is required, the expected schedule, service term and plot arrangement.",
+          "contextLink": {
+            "url": "/en/find-sheng-ji-master/",
+            "text": "See how to check a service provider’s credentials",
+            "after": "."
+          }
         },
         {
           "h3": "3. Confirm Records and Deliverables",
@@ -74,8 +83,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Zhong Sheng Ji Scam Warning: 5 Practical Checks Before You Pay",
-    "datePublished": "2026-01-01",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-17",
     "inLanguage": "en",
     "author": {
       "@type": "Person",

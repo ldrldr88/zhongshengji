@@ -192,3 +192,36 @@ for (const slug of ['about', 'yuyue']) {
   assert.ok(alternates.get(`${site}/${slug}/`).includes(`${site}/en/${slug}/`));
 }
 console.log('✓ 预约路径、多语言互链、字体及视频封面验证通过');
+
+const videoQuestions = new Set();
+const sitemap = fs.readFileSync('./public/sitemap.xml', 'utf8');
+for (const { url } of index.entries) {
+  const html = fs.readFileSync(`./public${new URL(url).pathname}index.html`, 'utf8');
+  const videoIds = new Set();
+  for (const [, source] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    JSON.parse(source, (_, node) => {
+      const types = [].concat(node?.['@type']);
+      if (types.includes('Article')) {
+        assert.ok(node.image && html.includes(`property="og:image" content="${node.image}"`), url);
+        assert.notEqual(node.datePublished, '2026-01-01', url);
+      }
+      if (types.includes('VideoObject')) {
+        assert.ok(node.name && node.description && node.thumbnailUrl && node.embedUrl && Date.parse(node.uploadDate), url);
+        videoIds.add(node.embedUrl);
+      }
+      if (url.includes('/video-') && types.includes('Question')) {
+        assert.ok(!videoQuestions.has(node.name), url + ' repeats ' + node.name);
+        videoQuestions.add(node.name);
+      }
+      return node;
+    });
+  }
+  if (url.endsWith('/video-kehu-quancheng/')) assert.equal(videoIds.size, 5);
+  const block = sitemap.split(`<loc>${url}</loc>`)[1].split('</url>')[0];
+  assert.equal((block.match(/<video:player_loc>/g) || []).length, videoIds.size, url);
+  for (const player of videoIds) {
+    assert.ok(block.includes(`<video:player_loc>${player}</video:player_loc>`), url);
+    assert.ok(html.includes(`src="${player}?`), url);
+  }
+}
+console.log('✓ 文章配图、视频结构化数据和网站地图验证通过');

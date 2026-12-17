@@ -40,15 +40,15 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "三分钟认识种生基·林家驊老师亲自介绍",
-    "description": "台湾兹心阁开运会馆官方视频，林家驊老师三分钟介绍种生基原理与林氏家族传承背景",
+    "name": "三分钟认识种生基：林家驊老师亲自介绍",
+    "description": "这段三分钟视频概览种生基的基本概念、林家驊老师的公开背景和兹心阁的服务方式，适合快速判断是否值得继续了解。",
     "thumbnailUrl": "https://img.youtube.com/vi/MxzwXcxO-r8/maxresdefault.jpg",
     "uploadDate": "2025-12-17T19:54:58-08:00",
     "embedUrl": "https://www.youtube.com/embed/MxzwXcxO-r8",
     "url": "https://www.youtube.com/watch?v=MxzwXcxO-r8",
     "inLanguage": "zh-TW",
     "duration": "PT3M10S",
-    "dateModified": "2026-09-22"
+    "dateModified": "2026-12-17"
   },
   "contentSummary": "这段三分钟视频概览种生基的基本概念、林家驊老师的公开背景和兹心阁的服务方式，适合快速判断是否值得继续了解。",
   "keyPoints": [
@@ -69,12 +69,12 @@
   ],
   "faqItems": [
     {
-      "question": "这段视频主要帮助我判断什么？",
-      "answer": "这段三分钟视频概览种生基的基本概念、林家驊老师的公开背景和兹心阁的服务方式，适合快速判断是否值得继续了解。"
+      "question": "三分钟介绍适合先了解什么？",
+      "answer": "可先了解林氏家族、兹心阁和仪式的大致安排。若考虑预约，再查看两档方案的期限和赴台要求。"
     },
     {
-      "question": "咨询前应该重点核实什么？",
-      "answer": "建议先核实先看清楚服务是什么、由谁执行、在哪里执行；同时确认继续阅读费用、流程、禁忌和真假辨别页面。涉及个人体验的说法不代表任何结果保证。"
+      "question": "看完后如何联系？",
+      "answer": "可通过微信 NSDG521 或本站邮箱联系梁先生。初次沟通说明所在地区、可否赴台和想问的问题即可。"
     }
   ]
 }

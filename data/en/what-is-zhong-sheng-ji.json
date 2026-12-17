@@ -15,7 +15,11 @@
         {
           "h3": "A Traditional Practice for a Living Person",
           "content": "Zhong Sheng Ji (種生基), commonly shortened to Sheng Ji, is described in Taoist and Chinese geomancy traditions as a service performed for a person who is still alive. It is sometimes translated as “living tomb” or “life-base Feng Shui”. These English labels are cultural translations, not medical or scientific terms.",
-          "contextLink": {"url":"/en/sheng-ji-vs-feng-shui/","text":"Compare Sheng Ji with traditional Yin Zhai Feng Shui","after":" to understand the difference in purpose and terminology."}
+          "contextLink": {
+            "url": "/en/sheng-ji-vs-feng-shui/",
+            "text": "Compare Sheng Ji with traditional Yin Zhai Feng Shui",
+            "after": " to understand the difference in purpose and terminology."
+          }
         },
         {
           "h3": "How It Differs from Ancestral Tomb Feng Shui",
@@ -23,7 +27,12 @@
         },
         {
           "h3": "What the Website Can and Cannot Establish",
-          "content": "This website can document the provider, contact details, stated lineage, location, process, pricing and recorded delivery. It cannot guarantee changes in health, wealth, career, marriage, fertility, longevity or fortune."
+          "content": "This website can document the provider, contact details, stated lineage, location, process, pricing and recorded delivery. It cannot guarantee changes in health, wealth, career, marriage, fertility, longevity or fortune.",
+          "contextLink": {
+            "url": "/en/sheng-ji-wealth-career-luck/",
+            "text": "Explore traditional wishes for work and family",
+            "after": "."
+          }
         }
       ]
     },
@@ -36,7 +45,12 @@
         },
         {
           "h3": "2. Personal Materials and Privacy",
-          "content": "The stated process may use hair, nail clippings, blood on absorbent paper and a worn garment. Before sending anything, confirm who receives the parcel, how the materials are used, how long they are retained and what happens to them after completion."
+          "content": "The stated process may use hair, nail clippings, blood on absorbent paper and a worn garment. Before sending anything, confirm who receives the parcel, how the materials are used, how long they are retained and what happens to them after completion.",
+          "contextLink": {
+            "url": "/en/sheng-ji-items-needed/",
+            "text": "Review the materials and privacy checklist",
+            "after": "."
+          }
         },
         {
           "h3": "3. Taiwan Ceremony and Delivery Record",
@@ -99,8 +113,7 @@
       "FAQPage"
     ],
     "headline": "What Is Zhong Sheng Ji? Meaning, Process, Price and Risks",
-    "datePublished": "2026-01-01",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-17",
     "inLanguage": "en",
     "author": {
       "@type": "Person",

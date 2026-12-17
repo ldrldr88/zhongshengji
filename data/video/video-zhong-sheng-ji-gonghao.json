@@ -13,15 +13,15 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "种生基九类传统祈愿方向与现实边界",
-    "description": "种生基功效包含九大方向：催官进职、进禄增财、启智开慧、求功名、保命化煞、延年益寿、求婚求子、招财聚富。台湾富贵双全龙穴官贵财富俱全，微信NSDG521。",
+    "name": "种生基九类传统祈愿方向：不等于结果保证",
+    "description": "本页整理传统文化语境中常被提到的事业、财富、健康、婚姻和家庭愿望。这些是服务诉求分类，不代表相应结果一定发生。",
     "thumbnailUrl": "https://img.youtube.com/vi/l7lIrlnH-8M/maxresdefault.jpg",
     "uploadDate": "2024-04-29T00:38:43-07:00",
     "embedUrl": "https://www.youtube.com/embed/l7lIrlnH-8M",
     "url": "https://www.youtube.com/watch?v=l7lIrlnH-8M",
     "inLanguage": "zh-TW",
     "duration": "PT1M10S",
-    "dateModified": "2026-09-20"
+    "dateModified": "2026-12-17"
   },
   "contentSummary": "本页整理传统文化语境中常被提到的事业、财富、健康、婚姻和家庭愿望。这些是服务诉求分类，不代表相应结果一定发生。",
   "keyPoints": [
@@ -42,12 +42,12 @@
   ],
   "faqItems": [
     {
-      "question": "这段视频主要帮助我判断什么？",
-      "answer": "本页整理传统文化语境中常被提到的事业、财富、健康、婚姻和家庭愿望。这些是服务诉求分类，不代表相应结果一定发生。"
+      "question": "为什么会把心愿分成九类？",
+      "answer": "分类便于说明不同祈愿主题，例如事业、学业、家庭与平安。分类数量不代表能实现的结果数量。"
     },
     {
-      "question": "咨询前应该重点核实什么？",
-      "answer": "建议先核实把抽象愿望改写成可观察、可记录的现实目标；同时确认健康、求子、投资和职业问题应同步寻求专业建议。涉及个人体验的说法不代表任何结果保证。"
+      "question": "可以同时表达几个愿望吗？",
+      "answer": "可以事先询问主持人如何记录不同主题。表达多个心愿不代表需要购买多项服务或一定获得对应结果。"
     }
   ]
 }

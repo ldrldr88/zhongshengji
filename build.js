@@ -609,6 +609,9 @@ function enrichDataForLanguage(data, lang, maps) {
   enriched.isServicePage = Boolean(data.isBooking || data.isAbout);
   enriched.brandName = brandNames[lang];
   const schema = { ...enriched.schema, publisher: publisher(lang) };
+  if ([].concat(schema['@type']).includes('Article')) {
+    schema.image = `${BASE_URL}/assets/img/og-default.png`;
+  }
   if (schema.author?.['@type'] === 'Person' && ['梁东荣', '梁東榮', 'Liang Dongrong'].includes(schema.author.name)) {
     schema.author = { ...schema.author, '@id': `${BASE_URL}/about/#liang-dongrong` };
   }
@@ -634,13 +637,13 @@ function escapeXml(value = '') {
 }
 
 function sitemapEntry(page) {
-  const videoXml = page.video ? `
+  const videoXml = (page.videos || []).map(video => `
     <video:video>
-      <video:thumbnail_loc>${escapeXml(page.video.thumbnailLoc)}</video:thumbnail_loc>
-      <video:title>${escapeXml(page.video.title)}</video:title>
-      <video:description>${escapeXml(page.video.description)}</video:description>
-      <video:player_loc>${escapeXml(page.video.playerLoc)}</video:player_loc>
-    </video:video>` : '';
+      <video:thumbnail_loc>${escapeXml(video.thumbnailLoc)}</video:thumbnail_loc>
+      <video:title>${escapeXml(video.title)}</video:title>
+      <video:description>${escapeXml(video.description)}</video:description>
+      <video:player_loc>${escapeXml(video.playerLoc)}</video:player_loc>
+    </video:video>`).join('');
 
   return `  <url>
     <loc>${BASE_URL}${page.loc}</loc>
@@ -717,6 +720,10 @@ function build() {
     filePath,
     rawData: readJson(filePath),
   }));
+  const watchVideos = new Map(videoRecords
+    .map(record => record.rawData)
+    .filter(item => item.mainVideoId && item.slug !== 'videos')
+    .map(item => [item.mainVideoId, item.schema]));
   const videoDirectory = videoRecords
     .map(record => record.rawData)
     .filter(record => record.slug !== 'videos')
@@ -758,6 +765,28 @@ function build() {
       ? rawData.faqItems
       : extractFaqItems(rawData.schema);
     if (baseSchema.thumbnailUrl) baseSchema.thumbnailUrl = coverUrl;
+    const clips = [];
+    if (baseSchema['@type'] === 'ItemList') {
+      baseSchema.itemListElement = rawData.videoGrid.map((entry, index) => {
+        const item = {
+          '@type': 'VideoObject',
+          name: entry.title,
+          description: entry.description,
+          url: `https://www.youtube.com/watch?v=${entry.videoId}`,
+          embedUrl: `https://www.youtube.com/embed/${entry.videoId}`,
+          thumbnailUrl: `${BASE_URL}/assets/img/video/${entry.videoId}.jpg`,
+          uploadDate: entry.uploadDate,
+          publisher: publisher('zh-hans'),
+        };
+        clips.push(item);
+        return { '@type': 'ListItem', position: index + 1, item };
+      });
+    } else if (rawData.slug === 'videos') {
+      const { name, description, uploadDate, duration, embedUrl } = watchVideos.get(coverId);
+      baseSchema.video = {
+        '@type': 'VideoObject', name, description, uploadDate, duration, embedUrl, thumbnailUrl: coverUrl,
+      };
+    }
     // For an ItemList, attribute the containing page rather than the list itself.
     const videoPublisher = publisher('zh-hans');
     const publishedSchema = baseSchema['@type'] === 'ItemList'
@@ -785,12 +814,17 @@ function build() {
       lastmod: [getLastmod(rawData, filePath), videoTemplateLastmod].sort().pop(),
       priority: data.slug === 'videos' ? '0.8' : '0.7',
       changefreq: 'monthly',
-      video: data.mainVideoId ? {
+      videos: data.mainVideoId ? [{
         thumbnailLoc: coverUrl,
         title: stripHtml(data.h1 || data.metaTitle),
         description: stripHtml(data.metaDescription || data.heroSub),
         playerLoc: `https://www.youtube.com/embed/${data.mainVideoId}`,
-      } : null,
+      }] : clips.map(item => ({
+        thumbnailLoc: item.thumbnailUrl,
+        title: item.name,
+        description: item.description,
+        playerLoc: item.embedUrl,
+      })),
     });
     contentEntries.push({
       language: 'zh-Hans',
