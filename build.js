@@ -20,6 +20,19 @@ function publisher(lang) {
 
 Handlebars.registerPartial('videoEmbed', fs.readFileSync('./templates/video-embed.html', 'utf8'));
 
+// Chinese entry pages use small, local stylesheets. Embed them in order to
+// avoid a second network round trip before the first paint on mobile.
+function inlineStyles(names) {
+  const css = names.map(name => {
+    const source = fs.readFileSync(path.join(PUBLIC_DIR, 'assets/css', name + '.css'), 'utf8');
+    if (/@import|url\(|<\/style/i.test(source)) throw new Error('Cannot inline ' + name);
+    return source.replace(/\/\*[\s\S]*?\*\//g, '').trim().replace(/\s*\n\s*/g, ' ');
+  }).join('\n');
+  return '<style data-local-styles>\n' + css + '\n  </style>';
+}
+
+Handlebars.registerHelper('articleStyles', lang => inlineStyles(['article-' + lang, 'contact-shared-v2']));
+
 const templates = {
   'zh-hans': Handlebars.compile(fs.readFileSync('./templates/page-zh-hans.html', 'utf-8')),
   'zh-hant': Handlebars.compile(fs.readFileSync('./templates/page-zh-hant.html', 'utf-8')),
@@ -638,6 +651,14 @@ function build() {
   ensureDir('./public/zh-tw');
   ensureDir('./public/en');
   removeStalePaths();
+
+  for (const [file, name] of [['index.html', 'home-zh-hans'], ['zh-tw/index.html', 'home-zh-hant']]) {
+    const target = path.join(PUBLIC_DIR, file);
+    const html = fs.readFileSync(target, 'utf8');
+    const styles = inlineStyles([name, 'contact-shared-v2', 'process-evidence']);
+    const rendered = html.replace(/<style data-local-styles>[\s\S]*?<\/style>/, () => styles);
+    if (rendered !== html) fs.writeFileSync(target, rendered);
+  }
 
   const maps = buildLanguageMaps();
   const pages = [];
