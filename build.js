@@ -33,6 +33,10 @@ function inlineStyles(names) {
 
 Handlebars.registerHelper('articleStyles', lang => inlineStyles(['article-' + lang, 'contact-shared-v2']));
 
+Handlebars.registerHelper('videoStyles', gallery => inlineStyles(
+  gallery ? ['video', 'contact-shared-v2', 'process-evidence'] : ['video', 'contact-shared-v2']
+));
+
 const templates = {
   'zh-hans': Handlebars.compile(fs.readFileSync('./templates/page-zh-hans.html', 'utf-8')),
   'zh-hant': Handlebars.compile(fs.readFileSync('./templates/page-zh-hant.html', 'utf-8')),
