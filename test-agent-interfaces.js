@@ -163,6 +163,18 @@ for (const { url, language } of index.entries) {
 console.log(`✓ 已核对 ${index.entries.length} 页的品牌名和机构标识`);
 
 const site = 'https://www.zhongshengji.vip';
+const homepageHeadings = { '/': '种生基', '/zh-tw/': '種生基', '/en/': 'Sheng Ji 生基' };
+const sectionLabels = {};
+for (const [path, title] of Object.entries(homepageHeadings)) {
+  const html = fs.readFileSync(`./public${path}index.html`, 'utf8');
+  const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)];
+  assert.deepEqual(headings.map(match => match[1].replace(/<[^>]+>/g, '')), [title], path);
+  const md = fs.readFileSync(`./public${path}index.md`, 'utf8');
+  assert.ok(md.split('\n').includes('# ' + title), path);
+  const lang = html.match(/<html lang="([^"]+)"/)[1];
+  sectionLabels[lang] = new Set([...html.matchAll(/class="(?:section-tag|inner-link-label|page-link-label)"[^>]*>([^<]+)</g)]
+    .map(match => match[1]));
+}
 const alternates = new Map();
 for (const { url, language } of index.entries) {
   const pathname = new URL(url).pathname;
@@ -197,13 +209,20 @@ console.log('✓ 预约路径、多语言互链、字体及视频封面验证通
 
 const videoQuestions = new Set();
 const sitemap = fs.readFileSync('./public/sitemap.xml', 'utf8');
-for (const { url } of index.entries) {
+for (const { url, description } of index.entries) {
   const html = fs.readFileSync(`./public${new URL(url).pathname}index.html`, 'utf8');
   const videoIds = new Set();
+  let articles = 0;
   for (const [, source] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     JSON.parse(source, (_, node) => {
       const types = [].concat(node?.['@type']);
       if (types.includes('Article')) {
+        articles++;
+        assert.deepStrictEqual(node.mainEntityOfPage, { '@type': 'WebPage', '@id': url }, url);
+        assert.ok(html.includes(`<link rel="canonical" href="${url}">`), url);
+        assert.ok(node.description?.trim(), url);
+        assert.equal(node.description, description, url);
+        assert.ok(sectionLabels[node.inLanguage]?.has(node.articleSection), url);
         assert.ok(node.image && html.includes(`property="og:image" content="${node.image}"`), url);
         assert.equal(node.inLanguage, html.match(/<html lang="([^"]+)"/)[1], url);
         assert.match(node.datePublished, /^\d{4}-\d{2}-\d{2}$/, url);
@@ -222,6 +241,7 @@ for (const { url } of index.entries) {
       return node;
     });
   }
+  if (html.includes('property="og:type" content="article"')) assert.equal(articles, 1, url);
   if (url.endsWith('/video-kehu-quancheng/')) assert.equal(videoIds.size, 5);
   const block = sitemap.split(`<loc>${url}</loc>`)[1].split('</url>')[0];
   assert.equal((block.match(/<video:player_loc>/g) || []).length, videoIds.size, url);

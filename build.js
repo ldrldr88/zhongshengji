@@ -108,7 +108,8 @@ function htmlToMarkdown(html) {
     .replace(/<style\b[\s\S]*?<\/style>/gi, '')
     .replace(/<nav\b[\s\S]*?<\/nav>/gi, '')
     .replace(/<footer\b[\s\S]*?<\/footer>/gi, '')
-    .replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, '\n# $1\n')
+    .replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, (_, heading) =>
+      '\n# ' + heading.replace(/<\/?span\b[^>]*>/gi, '') + '\n')
     .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/gi, '\n## $1\n')
     .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, '\n### $1\n')
     .replace(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, '[$2]($1)')
@@ -578,6 +579,38 @@ function buildLanguageMaps() {
   return maps;
 }
 
+// Group translations by the original slug, using labels from each homepage.
+function articleSection(slug, lang) {
+  const labels = (simplified, traditional, english) =>
+    ({ 'zh-hans': simplified, 'zh-hant': traditional, en: english })[lang];
+  switch (slug) {
+    case 'zhong-sheng-ji-jia-ge-fei-yong':
+      return labels('费用说明', '費用說明', 'Pricing');
+    case 'zhong-sheng-ji-duojiu-jian-xiao':
+      return labels('效果时间线', '效果時間線', 'Fundamentals');
+    case 'zhong-sheng-ji-zuofa-buzhou':
+    case 'zhong-sheng-ji-quan-guo-cheng':
+    case 'zhong-sheng-ji-xuyao-sheme-wupin':
+      return labels('仪式全过程', '儀式流程', 'Process');
+    case 'zhong-sheng-ji-pian-ju-bian-bie':
+      return labels('防骗指南', '防騙指南', 'Due Diligence');
+    case 'taiwan-lin-laoshi-zhong-sheng-ji':
+    case 'zhong-sheng-ji-fengshui-shi-nali-zhao':
+      return labels('师资背景', '深入了解', 'Due Diligence');
+    case 'malaixiya-xinjiapo-zhong-sheng-ji':
+    case 'xianggang-zhong-sheng-ji':
+      return labels('按场景了解', '深入了解', 'Overseas Clients');
+    case 'guanjian-juece-qian-zhong-sheng-ji':
+    case 'zinv-kaoshi-shengxue-zhong-sheng-ji':
+    case 'yunshi-shoucuo-zhuanyun-zhong-sheng-ji':
+    case 'jiankang-tiaoli-zhong-sheng-ji':
+    case 'qiyejia-jiazu-chuancheng-zhong-sheng-ji':
+      return labels('按场景了解', '深入了解', 'Learn More');
+    default:
+      return labels('基础知识', '基礎知識', 'Fundamentals');
+  }
+}
+
 function enrichDataForLanguage(data, lang, maps) {
   const enriched = { ...data };
   let record;
@@ -610,13 +643,19 @@ function enrichDataForLanguage(data, lang, maps) {
   enriched.brandName = brandNames[lang];
   const schema = { ...enriched.schema, publisher: publisher(lang) };
   if ([].concat(schema['@type']).includes('Article')) {
+    schema.mainEntityOfPage = {
+      '@type': 'WebPage',
+      '@id': `${BASE_URL}/${LANG_CONFIG[lang].outPrefix}${enriched.slug}/`,
+    };
+    schema.description = enriched.metaDescription;
+    schema.articleSection = articleSection(enriched.slugZhHans, lang);
     schema.inLanguage = { 'zh-hans': 'zh-CN', 'zh-hant': 'zh-TW', en: 'en' }[lang];
     schema.image = `${BASE_URL}/assets/img/og-default.png`;
   }
   if (schema.author?.['@type'] === 'Person' && ['梁东荣', '梁東榮', 'Liang Dongrong'].includes(schema.author.name)) {
     schema.author = { ...schema.author, '@id': `${BASE_URL}/about/#liang-dongrong` };
   }
-  enriched.schemaString = JSON.stringify(schema, null, 2);
+  enriched.schemaString = JSON.stringify(schema, null, 2).replace(/</g, '\\u003c');
   enriched.faqItems = extractFaqItems(enriched.schema);
   enriched.lang = lang;
 

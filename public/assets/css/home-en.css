@@ -29,6 +29,7 @@
     .eyebrow-line { width: 40px; height: 1px; background: var(--gold-dark); }
     .eyebrow-text { font-size: 0.72rem; letter-spacing: 0.3em; color: var(--gold); text-transform: uppercase; }
     .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 5.5vw, 3.8rem); font-weight: 700; color: var(--gold-light); line-height: 1.25; letter-spacing: 0.04em; margin-bottom: 12px; max-width: 760px; }
+    .hero h1 span:lang(zh) { display: block; letter-spacing: 0.314em; padding-inline-start: 0.274em; }
     .hero-sub { font-size: clamp(0.95rem, 2vw, 1.2rem); color: rgba(255,255,255,0.45); letter-spacing: 0.08em; margin-bottom: 28px; font-weight: 300; }
     .hero-desc { max-width: 600px; color: rgba(255,255,255,0.55); font-size: 0.95rem; line-height: 1.9; margin-bottom: 48px; }
     .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 64px; }
