@@ -19,7 +19,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Noto Serif SC', 'SimSun', serif;
+      font-family: 'Songti SC', 'STSong', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', serif;
       background: var(--paper);
       color: var(--text-body);
       line-height: 1.9;
@@ -44,7 +44,7 @@
     .nav-logo {
       color: var(--gold);
       font-size: 1.1rem;
-      font-weight: 900;
+      font-weight: 700;
       letter-spacing: 0.25em;
       text-decoration: none;
     }
@@ -129,7 +129,7 @@
     /* 第一层：H1 */
     .hero h1 {
       font-size: clamp(2rem, 5.5vw, 4rem);
-      font-weight: 900;
+      font-weight: 700;
       color: var(--gold-light);
       line-height: 1.25;
       letter-spacing: 0.06em;
@@ -202,7 +202,7 @@
 
     .stat-num {
       font-size: 1.5rem;
-      font-weight: 900;
+      font-weight: 700;
       color: var(--gold-light);
       letter-spacing: 0.05em;
       display: block;
@@ -363,7 +363,7 @@
     .benefit-char {
       font-size: 2rem;
       color: var(--gold-dark);
-      font-weight: 900;
+      font-weight: 700;
       letter-spacing: 0.1em;
       margin-bottom: 10px;
       display: block;
@@ -424,7 +424,7 @@
 
     .price-amount {
       font-size: 2.5rem;
-      font-weight: 900;
+      font-weight: 700;
       color: var(--gold-light);
       letter-spacing: 0.02em;
       line-height: 1;
@@ -547,7 +547,7 @@
 
     .master-name {
       font-size: 1.5rem;
-      font-weight: 900;
+      font-weight: 700;
       color: var(--ink);
       letter-spacing: 0.1em;
       margin-bottom: 4px;

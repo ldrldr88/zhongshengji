@@ -36,7 +36,7 @@
       track('contact_cta_click', { link_text: linkText });
     } else if (href.startsWith('mailto:')) {
       track('contact_email_click', { contact_method: 'email' });
-    } else if (href === '/yuyue/' || href.startsWith('/yuyue/?')) {
+    } else if (/^\/(?:en\/)?yuyue\/(?:[?#]|$)/.test(href)) {
       track('booking_process_click', { link_text: linkText });
     }
   });

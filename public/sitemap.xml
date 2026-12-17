@@ -20,6 +20,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/en/about/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/en/find-sheng-ji-master/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -146,6 +152,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/en/yuyue/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/guanjian-juece-qian-zhong-sheng-ji/</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -187,7 +199,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/n-PcN8TD7BE/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/n-PcN8TD7BE.jpg</video:thumbnail_loc>
       <video:title>种生基24个常见疑问：林家驊老师逐一视频解答</video:title>
       <video:description>这段合集把种生基的定义、流程、费用、风险、时效和服务辨别集中在一个页面，适合先建立完整概念，再按自己的疑问进入单独视频。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/n-PcN8TD7BE</video:player_loc>
@@ -199,7 +211,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/fj-1xmNxCvw/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/fj-1xmNxCvw.jpg</video:thumbnail_loc>
       <video:title>种生基大师那么多，怎么辨别真假？5个核心方法</video:title>
       <video:description>本页从可核实信息出发说明如何筛选服务者，重点是传承与身份、实际地点、过程记录、收费规则和长期公开记录，而不是只听口头承诺。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/fj-1xmNxCvw</video:player_loc>
@@ -211,7 +223,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/BsBo7SbVcck/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/BsBo7SbVcck.jpg</video:thumbnail_loc>
       <video:title>种生基多久会有效果？三个阶段时间线详解</video:title>
       <video:description>本页解释种生基相关体验为什么没有统一时间表。视频中的阶段只能作为传统文化从业者的经验说明，不能当作每个人都会发生的固定进度。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/BsBo7SbVcck</video:player_loc>
@@ -223,7 +235,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/wXSOKu5vMD8/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/wXSOKu5vMD8.jpg</video:thumbnail_loc>
       <video:title>种生基费用为什么这么高昂？三个核心原因</video:title>
       <video:description>本页拆解费用通常包含的地点维护、仪式执行和服务投入，并提醒咨询者在付款前索取完整人民币报价和交付范围。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/wXSOKu5vMD8</video:player_loc>
@@ -235,7 +247,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/MraPgAMJRvE/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/MraPgAMJRvE.jpg</video:thumbnail_loc>
       <video:title>坟墓的地方可以种生基吗？阴穴与阳穴的核心区别</video:title>
       <video:description>本页介绍传统堪舆语境中阴宅与生基地点的概念差别，帮助访客理解为什么服务方强调地点性质、土地使用和仪式边界。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/MraPgAMJRvE</video:player_loc>
@@ -247,7 +259,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/thzXswUurwc/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/thzXswUurwc.jpg</video:thumbnail_loc>
       <video:title>种生基需要用符咒吗？正统道法与符咒的关系</video:title>
       <video:description>本页说明符咒在相关道教仪式中的位置，并提醒访客不要把单一符号、物件或话术误认为完整服务。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/thzXswUurwc</video:player_loc>
@@ -259,7 +271,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/EcQ4XnmNC6s/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/EcQ4XnmNC6s.jpg</video:thumbnail_loc>
       <video:title>种生基有没有副作用？正统做法完整说明</video:title>
       <video:description>本页从传统文化服务的角度讨论“副作用”疑问。页面不把仪式描述为医疗行为，也不承诺对健康、寿命、子孙或运势产生确定结果。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/EcQ4XnmNC6s</video:player_loc>
@@ -271,7 +283,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/xgMzy-DN2Bg/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/xgMzy-DN2Bg.jpg</video:thumbnail_loc>
       <video:title>关于我们：兹心阁开运会馆历史与客户真实评价</video:title>
       <video:description>本页整理兹心阁的公开历史、传承介绍、服务团队和客户评价，方便访客把机构自述与可核实资料分开查看。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/xgMzy-DN2Bg</video:player_loc>
@@ -283,7 +295,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/fFKux69hI68/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/fFKux69hI68.jpg</video:thumbnail_loc>
       <video:title>何为种生基？林家驊老师视频解答</video:title>
       <video:description>本页用一段视频解释“种生基”在传统道家与堪舆文化中的含义、常见材料和地点概念，适合作为第一次了解时的入口。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/fFKux69hI68</video:player_loc>
@@ -295,7 +307,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/xv0dvTS-xkc/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/xv0dvTS-xkc.jpg</video:thumbnail_loc>
       <video:title>在家里可以种生基吗？为什么必须要在真龙正穴</video:title>
       <video:description>本页讨论为什么相关服务强调特定地点和完整流程，以及“在家自己做”这类说法需要核实哪些条件。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/xv0dvTS-xkc</video:player_loc>
@@ -313,7 +325,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/lAM2IT9cQVU/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/lAM2IT9cQVU.jpg</video:thumbnail_loc>
       <video:title>梁东荣亲身体验种生基全程演示视频</video:title>
       <video:description>本页记录梁东荣先生本人参与服务的过程，帮助访客了解大陆联系人、沟通方式和实际交付流程。个人体验是背景资料，不构成他人的结果保证。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/lAM2IT9cQVU</video:player_loc>
@@ -325,7 +337,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/qLXJUoCUGiI/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/qLXJUoCUGiI.jpg</video:thumbnail_loc>
       <video:title>台湾富贵双全龙穴实地视频：种生基风水宝地真实记录</video:title>
       <video:description>本页展示服务方所称“富贵双全龙穴”的现场环境，并介绍传统堪舆对地形与水局的解释。视频可用于了解现场；风水格局属于传统文化解释，不代表结果保证。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/qLXJUoCUGiI</video:player_loc>
@@ -337,7 +349,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/msBokmONn2Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/msBokmONn2Y.jpg</video:thumbnail_loc>
       <video:title>大多数人对种生基的迷思：6个常见误解纠正</video:title>
       <video:description>本页集中纠正常见误解，包括自己在家做、偷做、只靠符咒以及必然影响家人等说法，帮助访客把传闻和服务方公开流程分开。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/msBokmONn2Y</video:player_loc>
@@ -349,7 +361,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/VAoUglf4ZIc/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/VAoUglf4ZIc.jpg</video:thumbnail_loc>
       <video:title>多大年纪可以开始种生基？年龄限制完整解答</video:title>
       <video:description>本页讨论不同年龄阶段咨询种生基时应考虑的问题。是否参与不应只由年龄决定，更要看本人意愿、家庭沟通、预算和现实需求。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/VAoUglf4ZIc</video:player_loc>
@@ -361,7 +373,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/O1xcUCsri40/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/O1xcUCsri40.jpg</video:thumbnail_loc>
       <video:title>除了种生基之外还有没有其他改运方式？</video:title>
       <video:description>本页比较种生基、居住环境调整、择日和宗教法事等传统做法，帮助访客先明确目标，再判断是否需要任何付费服务。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/O1xcUCsri40</video:player_loc>
@@ -373,7 +385,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/6mptrWSrSzk/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/6mptrWSrSzk.jpg</video:thumbnail_loc>
       <video:title>种生基的起源：从唐宋皇室秘术到现代传承</video:title>
       <video:description>本页介绍种生基在民间与道家文化中的历史叙述，以及现代服务如何沿用相关概念。阅读时应区分传统记载、口述传承和可验证的现代资料。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/6mptrWSrSzk</video:player_loc>
@@ -385,7 +397,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/MxzwXcxO-r8/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/MxzwXcxO-r8.jpg</video:thumbnail_loc>
       <video:title>三分钟认识种生基：林家驊老师亲自介绍</video:title>
       <video:description>这段三分钟视频概览种生基的基本概念、林家驊老师的公开背景和兹心阁的服务方式，适合快速判断是否值得继续了解。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/MxzwXcxO-r8</video:player_loc>
@@ -397,7 +409,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/hZOglI1KdVU/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/hZOglI1KdVU.jpg</video:thumbnail_loc>
       <video:title>什么样的人需要种生基？适合人群完整解析</video:title>
       <video:description>本页讨论哪些人可能会主动了解种生基，同时强调没有任何人因为年龄、运势或一次挫折就“必须”购买这项服务。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/hZOglI1KdVU</video:player_loc>
@@ -409,7 +421,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/hejh9XRpB7A/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/hejh9XRpB7A.jpg</video:thumbnail_loc>
       <video:title>种生基在死后还有用吗？种生基的效期与时限</video:title>
       <video:description>本页从传统文化观点区分生基与阴宅的用途，并说明服务所针对的是在世者的文化诉求。相关说法不能验证身后结果。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/hejh9XRpB7A</video:player_loc>
@@ -421,7 +433,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/IKyBgVihzk4/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/IKyBgVihzk4.jpg</video:thumbnail_loc>
       <video:title>偷种生基的后果：三重危险完整解析</video:title>
       <video:description>本页说明未经授权进入土地、私自安置物品或所谓“偷种”方案可能带来的安全、法律和诈骗风险。本站不建议尝试任何未经许可的做法。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/IKyBgVihzk4</video:player_loc>
@@ -433,7 +445,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/qJqsWJv9zE8/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/qJqsWJv9zE8.jpg</video:thumbnail_loc>
       <video:title>我们为自己团队举办种生基：服务者亦是受益者</video:title>
       <video:description>本页记录服务团队成员自己的参与过程，用于展示团队如何理解和执行这项传统文化服务。内部体验可以提供背景，但不是独立效果证明。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/qJqsWJv9zE8</video:player_loc>
@@ -445,7 +457,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/pX0UCni8L7g/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/pX0UCni8L7g.jpg</video:thumbnail_loc>
       <video:title>为什么我们的种生基比别人好？三大核心优势</video:title>
       <video:description>本页列出服务方认为自身具有的地点、传承和公开记录优势。选择时应把这些主张转化为可核实的问题，而不是直接接受“最好”的结论。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/pX0UCni8L7g</video:player_loc>
@@ -457,7 +469,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/0K8hzEtlG88/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/0K8hzEtlG88.jpg</video:thumbnail_loc>
       <video:title>种生基的玄学依据：道家地气与命运格局的理论基础</video:title>
       <video:description>本页介绍道家堪舆关于地气、人与环境关系的传统理论。它属于文化与信仰范畴，不能作为科学、医疗或投资结论。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/0K8hzEtlG88</video:player_loc>
@@ -469,7 +481,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/Se0uUKqkLgE/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/Se0uUKqkLgE.jpg</video:thumbnail_loc>
       <video:title>种生基会影响子孙运势吗？正统做法完整解答</video:title>
       <video:description>本页回应“是否影响子孙”的常见顾虑，并介绍服务方的传统解释。由于这类影响无法作普遍验证，页面不作确定性保证。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/Se0uUKqkLgE</video:player_loc>
@@ -481,7 +493,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/ralIfMhfZSE/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/ralIfMhfZSE.jpg</video:thumbnail_loc>
       <video:title>怎么证明林大师种生基不是骗人的？五大可核实证据</video:title>
       <video:description>本页把“是不是骗人的”转化为可操作的核查清单：公开联系人、实际执行安排、过程记录、收费规则以及可以长期联系的服务主体。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/ralIfMhfZSE</video:player_loc>
@@ -493,7 +505,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/KLqitpQm52M/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/KLqitpQm52M.jpg</video:thumbnail_loc>
       <video:title>种生基可以种几次？次数与间隔时间完整解答</video:title>
       <video:description>本页讨论是否可以重复参与及续期、升级等安排。次数不应成为销售目标，应根据个人需求、上一阶段体验和可承受预算重新判断。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/KLqitpQm52M</video:player_loc>
@@ -505,7 +517,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/PtDzxqBfl5I/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/PtDzxqBfl5I.jpg</video:thumbnail_loc>
       <video:title>种生基的程序：两天完整仪式步骤详解</video:title>
       <video:description>本页按顺序介绍咨询准备、法会仪式、地点安置和后续记录，帮助访客在预约前知道各阶段应收到什么信息。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/PtDzxqBfl5I</video:player_loc>
@@ -517,7 +529,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/l7lIrlnH-8M/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/l7lIrlnH-8M.jpg</video:thumbnail_loc>
       <video:title>种生基九类传统祈愿方向：不等于结果保证</video:title>
       <video:description>本页整理传统文化语境中常被提到的事业、财富、健康、婚姻和家庭愿望。这些是服务诉求分类，不代表相应结果一定发生。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/l7lIrlnH-8M</video:player_loc>
@@ -529,7 +541,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/9Gx7sj6gQuU/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/9Gx7sj6gQuU.jpg</video:thumbnail_loc>
       <video:title>种生基的好处：九大功效方向全面梳理</video:title>
       <video:description>本页归纳人们咨询种生基时常见的愿望，并说明应如何理性理解所谓“好处”。个人体验可能不同，本站不承诺具体运势、健康或财富结果。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/9Gx7sj6gQuU</video:player_loc>
@@ -541,7 +553,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/Wf1_0FUpBoM/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/Wf1_0FUpBoM.jpg</video:thumbnail_loc>
       <video:title>种生基之后作奸犯科会怎么样？正气与邪行的关系</video:title>
       <video:description>本页从传统伦理角度讨论仪式与个人行为的关系。无论是否参与传统文化服务，每个人都应对自己的行为承担法律与道德责任。页面含视频、文字要点与相关资料。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/Wf1_0FUpBoM</video:player_loc>
@@ -553,7 +565,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/MxzwXcxO-r8/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.zhongshengji.vip/assets/img/video/MxzwXcxO-r8.jpg</video:thumbnail_loc>
       <video:title>种生基官方视频中心</video:title>
       <video:description>兹心阁林家驊老师种生基视频合集：关于我们介绍、客户全程种生基视频见证、龙穴土地实录、24个常见疑问解答，所有视频公开透明。微信NSDG521。</video:description>
       <video:player_loc>https://www.youtube.com/embed/MxzwXcxO-r8</video:player_loc>

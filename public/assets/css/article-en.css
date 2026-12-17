@@ -273,6 +273,7 @@
       text-align: center;
     }
     .footer-links {
+      list-style: none;
       display: flex;
       gap: 18px;
       justify-content: center;
@@ -316,4 +317,12 @@
       .hero { padding: 48px 5% 40px; }
       h2 { font-size: 1.35rem; }
       .contact-section { padding: 36px 20px; }
+    }
+
+    [id] { scroll-margin-top: 76px; }
+    .main-wrapper > section:first-child h2 { margin-top: 0; }
+    .main-wrapper section a { color: #745318; text-underline-offset: 3px; }
+    .contact-section > .btn-primary + .wechat-contact-panel { margin-top: 24px; }
+    @media (max-width: 480px) {
+      .price-grid { grid-template-columns: 1fr; }
     }

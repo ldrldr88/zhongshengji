@@ -19,7 +19,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Noto Serif SC', 'SimSun', '宋体', serif;
+      font-family: 'Songti SC', 'STSong', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', serif;
       background: var(--paper);
       color: var(--text-body);
       line-height: 1.9;

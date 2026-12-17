@@ -161,3 +161,34 @@ for (const { url, language } of index.entries) {
   assert.ok(hasOrganization, url);
 }
 console.log(`✓ 已核对 ${index.entries.length} 页的品牌名和机构标识`);
+
+const site = 'https://www.zhongshengji.vip';
+const alternates = new Map();
+for (const { url, language } of index.entries) {
+  const pathname = new URL(url).pathname;
+  const html = fs.readFileSync(`./public${pathname}index.html`, 'utf8');
+  assert.doesNotMatch(html, /fonts\.googleapis|fonts\.gstatic|googletagmanager\.com/, pathname);
+  assert.ok(html.includes('src="/assets/js/analytics.js" defer'), pathname);
+  assert.equal(html.includes('/assets/css/english-fonts.css'), language === 'en', pathname);
+  const targets = [...html.matchAll(/<link rel="alternate" hreflang="[^"]+"\s+href="([^"]+)"/g)].map(match => match[1]);
+  alternates.set(url, targets);
+  if (language === 'en') {
+    assert.ok(html.includes('href="/en/yuyue/"'), pathname);
+    assert.ok(html.includes('href="/en/about/"'), pathname);
+    assert.doesNotMatch(html, /<a [^>]*href="\/yuyue\/"[^>]*>(?!简体)/, pathname);
+  } else {
+    assert.doesNotMatch(html, /<a [^>]*href="\/en\/yuyue\/[^"]*"[^>]*>(?!EN|English)/, pathname);
+  }
+  for (const [frame] of html.matchAll(/<iframe\b[^>]+>/g)) {
+    const id = frame.match(/src="https:\/\/www\.youtube\.com\/embed\/([\w-]{11})/)[1];
+    assert.ok(frame.includes('srcdoc=') && frame.includes(`/assets/img/video/${id}.jpg`), pathname);
+    assert.ok(fs.existsSync(`./public/assets/img/video/${id}.jpg`), id);
+  }
+}
+for (const [url, targets] of alternates) {
+  for (const target of targets) assert.ok(alternates.get(target)?.includes(url), url + ' ↔ ' + target);
+}
+for (const slug of ['about', 'yuyue']) {
+  assert.ok(alternates.get(`${site}/${slug}/`).includes(`${site}/en/${slug}/`));
+}
+console.log('✓ 预约路径、多语言互链、字体及视频封面验证通过');

@@ -1,0 +1,35 @@
+{
+  "slug": "about",
+  "slugZhHans": "about",
+  "isAbout": true,
+  "metaTitle": "About Zi Xin Ge | The Lin Family and Your Booking Contact",
+  "metaDescription": "Meet the Lin family in Kaohsiung, Taiwan. Find out who leads the Sheng Ji ceremony and how to contact Liang Dongrong about plans, visits and fees.",
+  "metaKeywords": "Zi Xin Ge, Kaohsiung, Lin Zhi-Ying, Lin Jia-Hua, Liang Dongrong",
+  "h1": "About Zi Xin Ge",
+  "heroSub": "The Lin family hosts Sheng Ji ceremonies in Taiwan. Liang Dongrong handles enquiries and booking arrangements for overseas clients.",
+  "sections": [
+    {
+      "h2": "The people behind the service",
+      "items": [
+        {"h3": "Lin Zhi-Ying, founder", "content": "Lin Zhi-Ying began offering consultations in 1986 and founded Zi Xin Ge in Kaohsiung, Taiwan, in 2005. The family’s practice draws on traditional Chinese feng shui and calendar systems."},
+        {"h3": "Lin Jia-Hua, ceremony lead", "content": "Lin Jia-Hua represents the third generation of the family’s practice. He coordinates the ceremony in Taiwan, from selecting the date to the second day at the site.", "contextLink": {"url": "/en/taiwan-sheng-ji-master/", "text": "Read more about the Lin family", "after": "."}},
+        {"h3": "Liang Dongrong, booking contact", "content": "Mr. Liang answers questions about the two plans, fees, travel and timing. He coordinates arrangements with the team in Taiwan and follows up on delivery."}
+      ]
+    },
+    {
+      "h2": "What to check before you decide",
+      "items": [
+        {"h3": "Ask for a written agreement", "content": "Check who provides the service and receives payment, which site and dates are proposed, what the price includes and what happens if your plans change.", "contextLink": {"url": "/en/yuyue/", "text": "Compare the two plans and review the booking steps", "after": "."}},
+        {"h3": "Decide what you are comfortable sharing", "content": "Ask how personal items and recordings are handled and whether anyone may publish them. A record of a ceremony documents the process. It cannot establish a health, financial or personal outcome."}
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Zi Xin Ge",
+    "inLanguage": "en",
+    "url": "https://www.zhongshengji.vip/en/about/",
+    "about": {"@id": "https://www.zhongshengji.vip/#organization"}
+  }
+}

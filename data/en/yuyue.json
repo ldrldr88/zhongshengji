@@ -1,0 +1,27 @@
+{
+  "slug": "yuyue",
+  "slugZhHans": "yuyue",
+  "isBooking": true,
+  "metaTitle": "Book a Sheng Ji Consultation in Taiwan | Zi Xin Ge",
+  "metaDescription": "Compare both Sheng Ji plans, deposits and travel requirements. Review the seven booking steps and contact Liang Dongrong by email or WeChat.",
+  "metaKeywords": "Sheng Ji booking, Zi Xin Ge, Taiwan, Sheng Ji fees",
+  "h1": "How to book a Sheng Ji consultation",
+  "heroSub": "Start with an email or a WeChat message to Liang Dongrong. You can ask about costs and travel before making a payment.",
+  "showPrice": true,
+  "steps": [
+    {"title": "Send an enquiry", "text": "Tell Mr. Liang which plan you are considering, where you live and whether you can travel to Taiwan. Leave out identity documents, medical details and private photographs."},
+    {"title": "Confirm the terms and deposit", "text": "Ask for a written quote, the payment recipient and method, the schedule, and the terms for cancellation, refunds and rescheduling. If you decide to proceed, the deposit is RMB 10,000 for either plan. Keep the receipt."},
+    {"title": "Check the preparation kit", "text": "After the deposit, the team arranges a kit. Review the written list with Mr. Liang. Ask who will handle each item, how long it will be kept and how it will be returned or disposed of."},
+    {"title": "Verify arrangements before paying the balance", "text": "Confirm the remaining payment, travel dates and any delivery arrangements in writing. Do not collect or send biological samples on the basis of a web page. If requirements or permissions are unclear, pause and ask for clarification."},
+    {"title": "Confirm receipt in Taiwan", "text": "For remote participation, Mr. Liang coordinates with Master Lin in Taiwan. Ask for confirmation of receipt. For in-person attendance, agree on a meeting place and time before booking travel."},
+    {"title": "Agree on the ceremony date", "text": "Master Lin selects a date for the two-day ceremony. The first day takes place at the hall and the second at the site. Confirm the arrangements for filming and who may see the recording."},
+    {"title": "Check the return arrangements", "text": "Confirm how you will receive the ceremonial garment, silver ingot and video. Ask about delivery costs and the contact for follow-up questions."}
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "How to book a Sheng Ji consultation",
+    "inLanguage": "en",
+    "url": "https://www.zhongshengji.vip/en/yuyue/"
+  }
+}

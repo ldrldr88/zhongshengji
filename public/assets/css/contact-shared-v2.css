@@ -157,3 +157,22 @@
     font-size: clamp(1.65rem, 10vw, 2.25rem);
   }
 }
+
+:is(.main-wrapper, .main) > .service-notice { color: #514024; }
+
+/* Keep language selection available to visitors on narrow screens. */
+@media (max-width: 480px) {
+  nav:is(.nav, .site-nav) { padding-inline: 3%; }
+  nav .lang-switcher { display: flex; gap: 5px; }
+  nav .lang-btn { padding: 9px 2px; font-size: .77rem; color: #d9c07a; }
+  nav .lang-btn.active { color: #fff2d1; }
+  nav .nav-logo { font-size: .98rem; letter-spacing: .03em; }
+  nav .nav-cta { padding: 7px 9px; letter-spacing: 0; }
+}
+@media (max-width: 360px) {
+  nav .lang-sep { display: none; }
+  nav .lang-btn { padding-inline: 0; }
+  nav .nav-logo { font-size: .91rem; }
+  nav .nav-cta { padding-inline: 6px; font-size: .8rem; }
+  nav .lang-switcher { gap: 7px; }
+}

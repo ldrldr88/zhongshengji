@@ -2,7 +2,7 @@
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
   "generatedAt": "2026-12-17T00:00:00.000Z",
-  "total": 102,
+  "total": 104,
   "entries": [
     {
       "language": "zh-Hans",
@@ -349,6 +349,13 @@
     },
     {
       "language": "en",
+      "title": "About Zi Xin Ge | The Lin Family and Your Booking Contact",
+      "description": "Meet the Lin family in Kaohsiung, Taiwan. Find out who leads the Sheng Ji ceremony and how to contact Liang Dongrong about plans, visits and fees.",
+      "url": "https://www.zhongshengji.vip/en/about/",
+      "updated": "2026-12-17"
+    },
+    {
+      "language": "en",
       "title": "How to Choose a Zhong Sheng Ji Service Team",
       "description": "Use five practical checks: official contact, clear service arrangement, personal-material privacy, transparent RMB pricing and realistic outcome boundaries.",
       "url": "https://www.zhongshengji.vip/en/find-sheng-ji-master/",
@@ -493,6 +500,13 @@
       "description": "What is Zhong Sheng Ji? Learn its cultural meaning, process, RMB 72,000 and RMB 500,000 plans, RMB 10,000 deposit, practical costs, risks and limits.",
       "url": "https://www.zhongshengji.vip/en/what-is-zhong-sheng-ji/",
       "updated": "2026-10-18"
+    },
+    {
+      "language": "en",
+      "title": "Book a Sheng Ji Consultation in Taiwan | Zi Xin Ge",
+      "description": "Compare both Sheng Ji plans, deposits and travel requirements. Review the seven booking steps and contact Liang Dongrong by email or WeChat.",
+      "url": "https://www.zhongshengji.vip/en/yuyue/",
+      "updated": "2026-12-17"
     },
     {
       "language": "zh-Hans",

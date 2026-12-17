@@ -1,0 +1,14 @@
+<iframe
+  src="https://www.youtube.com/embed/{{id}}?rel=0"
+  srcdoc="&lt;!doctype html&gt;&lt;html lang='zh-CN'&gt;&lt;meta charset='utf-8'&gt;&lt;title&gt;播放视频&lt;/title&gt;&lt;style&gt;
+    body{margin:0;background:#110e06}
+    a,img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+    a:focus-visible{outline:4px solid #e8c97a;outline-offset:-5px}
+    span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:8px 18px;border:1px solid #e8c97a;background:#110e06ed;color:#fff3cd;font:600 15px/1.4 system-ui;border-radius:4px;white-space:nowrap}
+    a:hover span,a:focus-visible span{color:#110e06;background:#e8c97a}
+  &lt;/style&gt;&lt;a href='https://www.youtube.com/embed/{{id}}?rel=0&amp;amp;autoplay=1'&gt;&lt;img src='/assets/img/video/{{id}}.jpg' alt=''&gt;&lt;span&gt;▶ 播放视频&lt;/span&gt;&lt;/a&gt;&lt;/html&gt;"
+  title="{{title}}"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+  allowfullscreen
+  loading="{{loading}}">
+</iframe>

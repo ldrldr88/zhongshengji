@@ -18,6 +18,8 @@ function publisher(lang) {
   };
 }
 
+Handlebars.registerPartial('videoEmbed', fs.readFileSync('./templates/video-embed.html', 'utf8'));
+
 const templates = {
   'zh-hans': Handlebars.compile(fs.readFileSync('./templates/page-zh-hans.html', 'utf-8')),
   'zh-hant': Handlebars.compile(fs.readFileSync('./templates/page-zh-hant.html', 'utf-8')),
@@ -388,6 +390,8 @@ function writeAgentResources() {
     '/videos/',
     '/zh-tw/',
     '/en/',
+    '/en/yuyue/',
+    '/en/about/',
   ]);
   const coreEntries = contentEntries.filter(entry => {
     const pathname = new URL(entry.url).pathname;
@@ -585,6 +589,7 @@ function enrichDataForLanguage(data, lang, maps) {
     enriched.slugEn = reciprocalEn || '';
   }
 
+  enriched.isServicePage = Boolean(data.isBooking || data.isAbout);
   enriched.brandName = brandNames[lang];
   const schema = { ...enriched.schema, publisher: publisher(lang) };
   if (schema.author?.['@type'] === 'Person' && ['梁东荣', '梁東榮', 'Liang Dongrong'].includes(schema.author.name)) {
@@ -699,6 +704,14 @@ function build() {
   const videoTemplateLastmod = fs.statSync('./templates/page-video.html').mtime.toISOString().slice(0, 10);
 
   videoRecords.forEach(({ filePath, rawData }) => {
+    const coverId = rawData.mainVideoId || rawData.videoGrid?.[0]?.videoId;
+    const videoIds = [coverId, ...(rawData.videoGrid || []).map(item => item.videoId)];
+    for (const id of videoIds) {
+      if (!/^[a-zA-Z0-9_-]{11}$/.test(id) || !fs.existsSync(path.join(PUBLIC_DIR, 'assets/img/video', id + '.jpg'))) {
+        throw new Error('Missing local video cover for ' + id);
+      }
+    }
+    const coverUrl = `${BASE_URL}/assets/img/video/${coverId}.jpg`;
     const currentIndex = videoDirectory.findIndex(item => item.slug === rawData.slug);
     const relatedVideos = currentIndex < 0 ? [] : Array.from({ length: Math.min(4, videoDirectory.length - 1) }, (_, offset) => (
       videoDirectory[(currentIndex + offset + 1) % videoDirectory.length]
@@ -719,6 +732,7 @@ function build() {
     const faqItems = Array.isArray(rawData.faqItems) && rawData.faqItems.length > 0
       ? rawData.faqItems
       : extractFaqItems(rawData.schema);
+    if (baseSchema.thumbnailUrl) baseSchema.thumbnailUrl = coverUrl;
     // For an ItemList, attribute the containing page rather than the list itself.
     const videoPublisher = publisher('zh-hans');
     const publishedSchema = baseSchema['@type'] === 'ItemList'
@@ -727,6 +741,7 @@ function build() {
     const schema = addFaqSchema(publishedSchema, faqItems);
     const data = {
       ...rawData,
+      coverId,
       brandName: brandNames['zh-hans'],
       schemaString: JSON.stringify(schema, null, 2),
       faqItems,
@@ -746,7 +761,7 @@ function build() {
       priority: data.slug === 'videos' ? '0.8' : '0.7',
       changefreq: 'monthly',
       video: data.mainVideoId ? {
-        thumbnailLoc: `https://img.youtube.com/vi/${data.mainVideoId}/hqdefault.jpg`,
+        thumbnailLoc: coverUrl,
         title: stripHtml(data.h1 || data.metaTitle),
         description: stripHtml(data.metaDescription || data.heroSub),
         playerLoc: `https://www.youtube.com/embed/${data.mainVideoId}`,

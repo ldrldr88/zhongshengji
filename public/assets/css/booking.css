@@ -7,10 +7,10 @@
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Noto Serif SC', 'SimSun', serif; background: var(--paper); color: var(--text-body); line-height: 1.9; }
+    body { font-family: 'Songti SC', 'STSong', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', serif; background: var(--paper); color: var(--text-body); line-height: 1.9; }
 
     .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; background: rgba(17,14,6,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--gold-dark); height: 62px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; }
-    .nav-logo { color: var(--gold); font-size: 1.1rem; font-weight: 900; letter-spacing: 0.25em; text-decoration: none; }
+    .nav-logo { color: var(--gold); font-size: 1.1rem; font-weight: 700; letter-spacing: 0.25em; text-decoration: none; }
     .nav-links { display: flex; gap: 24px; list-style: none; }
     .nav-links a { color: rgba(255,255,255,0.55); font-size: 0.82rem; letter-spacing: 0.1em; text-decoration: none; }
     .nav-links a:hover { color: var(--gold); }
@@ -56,7 +56,7 @@
       background: var(--ink);
       color: var(--gold-light);
       font-size: 1rem;
-      font-weight: 900;
+      font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -146,7 +146,7 @@
     @media (max-width: 560px) { .return-grid { grid-template-columns: 1fr; } }
 
     .return-card { background: var(--ink-mid); padding: 28px 24px; text-align: center; }
-    .return-num { font-size: 1.6rem; font-weight: 900; color: var(--gold); margin-bottom: 10px; }
+    .return-num { font-size: 1.6rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
     .return-name { font-size: 0.9rem; font-weight: 700; color: var(--gold-light); margin-bottom: 6px; }
     .return-desc { font-size: 0.78rem; color: rgba(255,255,255,0.45); line-height: 1.7; }
 
@@ -168,7 +168,7 @@
     .contact-final h2 { color: var(--gold-light); border: none; margin: 0 0 12px; }
     .contact-final h2::before { display: none; }
     .contact-final p { color: rgba(255,255,255,0.45); font-size: 0.9rem; margin-bottom: 36px; }
-    .wechat-big { font-size: 1.8rem; font-weight: 900; color: var(--gold-light); letter-spacing: 0.1em; margin: 16px 0; }
+    .wechat-big { font-size: 1.8rem; font-weight: 700; color: var(--gold-light); letter-spacing: 0.1em; margin: 16px 0; }
     .contact-meta { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
     .cm-item { text-align: center; }
     .cm-label { font-size: 0.65rem; letter-spacing: 0.2em; color: var(--gold-dark); margin-bottom: 4px; }

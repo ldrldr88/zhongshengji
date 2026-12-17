@@ -8,7 +8,7 @@
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Noto Serif SC', 'MingLiU', serif; background: var(--paper); color: var(--text-body); line-height: 1.9; overflow-x: hidden; }
+    body { font-family: 'Songti TC', 'PMingLiU', 'MingLiU', 'Noto Serif TC', 'Noto Serif CJK TC', serif; background: var(--paper); color: var(--text-body); line-height: 1.9; overflow-x: hidden; }
 
     /* 語言切換 */
     .lang-switcher { display: flex; align-items: center; gap: 8px; }
@@ -20,7 +20,7 @@
 
     /* 導航 */
     .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; background: rgba(17,14,6,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--gold-dark); height: 62px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; }
-    .nav-logo { color: var(--gold); font-size: 1.1rem; font-weight: 900; letter-spacing: 0.25em; text-decoration: none; }
+    .nav-logo { color: var(--gold); font-size: 1.1rem; font-weight: 700; letter-spacing: 0.25em; text-decoration: none; }
     .nav-links { display: none; }
     .nav-cta { background: var(--gold); color: var(--ink); padding: 7px 20px; font-weight: 700; letter-spacing: 0.08em; border-radius: 1px; text-decoration: none; font-size: 0.88rem; }
     .nav-cta:hover { background: var(--gold-light); }
@@ -31,7 +31,7 @@
     .hero-eyebrow { display: flex; align-items: center; gap: 16px; margin-bottom: 36px; }
     .eyebrow-line { width: 40px; height: 1px; background: var(--gold-dark); }
     .eyebrow-text { font-size: 0.72rem; letter-spacing: 0.3em; color: var(--gold); }
-    .hero h1 { font-size: clamp(2rem, 5.5vw, 4rem); font-weight: 900; color: var(--gold-light); line-height: 1.25; letter-spacing: 0.06em; margin-bottom: 12px; max-width: 720px; }
+    .hero h1 { font-size: clamp(2rem, 5.5vw, 4rem); font-weight: 700; color: var(--gold-light); line-height: 1.25; letter-spacing: 0.06em; margin-bottom: 12px; max-width: 720px; }
     .hero-h1-sub { font-size: clamp(1rem, 2.5vw, 1.5rem); color: rgba(255,255,255,0.45); letter-spacing: 0.12em; margin-bottom: 32px; font-weight: 400; }
     .hero-desc { max-width: 560px; color: rgba(255,255,255,0.55); font-size: 0.95rem; line-height: 1.85; margin-bottom: 48px; }
     .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 64px; }
@@ -42,7 +42,7 @@
     .hero-stats { display: flex; gap: 0; border: 1px solid var(--border); }
     .stat-item { padding: 20px 36px; text-align: center; border-right: 1px solid var(--border); }
     .stat-item:last-child { border-right: none; }
-    .stat-num { font-size: 1.5rem; font-weight: 900; color: var(--gold-light); letter-spacing: 0.05em; display: block; }
+    .stat-num { font-size: 1.5rem; font-weight: 700; color: var(--gold-light); letter-spacing: 0.05em; display: block; }
     .stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.35); letter-spacing: 0.15em; margin-top: 4px; }
     @media (max-width: 600px) { .hero-stats { flex-direction: column; } .stat-item { border-right: none; border-bottom: 1px solid var(--border); } .stat-item:last-child { border-bottom: none; } }
 
@@ -70,7 +70,7 @@
     @media (max-width: 700px) { .benefits-grid { grid-template-columns: repeat(2,1fr); } }
     .benefit-card { background: var(--paper); padding: 32px 28px; text-align: center; transition: background 0.2s; }
     .benefit-card:hover { background: var(--paper-dark); }
-    .benefit-char { font-size: 2rem; color: var(--gold-dark); font-weight: 900; letter-spacing: 0.1em; margin-bottom: 10px; display: block; }
+    .benefit-char { font-size: 2rem; color: var(--gold-dark); font-weight: 700; letter-spacing: 0.1em; margin-bottom: 10px; display: block; }
     .benefit-name { font-size: 1rem; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
     .benefit-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.7; }
 
@@ -79,7 +79,7 @@
     .price-card { padding: 48px 40px; background: var(--ink-mid); position: relative; }
     .price-card.featured { background: linear-gradient(145deg,#1a1408,#0e0b04); border: 1px solid var(--gold-dark); }
     .price-tag { font-size: 0.72rem; letter-spacing: 0.2em; color: var(--gold-dark); margin-bottom: 16px; }
-    .price-amount { font-size: 2.5rem; font-weight: 900; color: var(--gold-light); letter-spacing: 0.02em; line-height: 1; margin-bottom: 6px; }
+    .price-amount { font-size: 2.5rem; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; line-height: 1; margin-bottom: 6px; }
     .price-period { font-size: 0.85rem; color: rgba(255,255,255,0.35); margin-bottom: 28px; }
     .price-features { list-style: none; margin-bottom: 36px; }
     .price-features li { font-size: 0.88rem; color: rgba(255,255,255,0.6); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; gap: 10px; }
