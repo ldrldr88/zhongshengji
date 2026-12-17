@@ -171,6 +171,8 @@ for (const { url, language } of index.entries) {
   assert.ok(html.includes('src="/assets/js/analytics.js" defer'), pathname);
   assert.equal(html.includes('/assets/css/english-fonts.css'), language === 'en', pathname);
   const targets = [...html.matchAll(/<link rel="alternate" hreflang="[^"]+"\s+href="([^"]+)"/g)].map(match => match[1]);
+  assert.ok(!targets.length || targets.some(target => target !== url), url);
+  assert.doesNotMatch(html, /<div class="reader-guide-links" aria-label=/, url);
   alternates.set(url, targets);
   if (language === 'en') {
     assert.ok(html.includes('href="/en/yuyue/"'), pathname);
@@ -203,6 +205,10 @@ for (const { url } of index.entries) {
       const types = [].concat(node?.['@type']);
       if (types.includes('Article')) {
         assert.ok(node.image && html.includes(`property="og:image" content="${node.image}"`), url);
+        assert.equal(node.inLanguage, html.match(/<html lang="([^"]+)"/)[1], url);
+        assert.match(node.datePublished, /^\d{4}-\d{2}-\d{2}$/, url);
+        assert.equal(new Date(node.datePublished).toISOString().slice(0, 10), node.datePublished, url);
+        assert.ok(Date.parse(node.datePublished) <= Date.parse(node.dateModified), url);
         assert.notEqual(node.datePublished, '2026-01-01', url);
       }
       if (types.includes('VideoObject')) {

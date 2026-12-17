@@ -55,19 +55,19 @@
     .master-left { border-right: 1px solid var(--border); padding-right: 32px; }
     @media (max-width: 640px) { .master-left { border-right: none; padding-right: 0; border-bottom: 1px solid var(--border); padding-bottom: 20px; } }
 
-    .master-gen-tag { font-size: 0.68rem; letter-spacing: 0.25em; color: var(--gold-dark); margin-bottom: 10px; }
+    .master-gen-tag { font-size: 0.68rem; letter-spacing: 0.25em; color: #73531b; margin-bottom: 10px; }
     .master-name-big { font-size: 2rem; font-weight: 700; color: var(--ink); letter-spacing: 0.12em; margin-bottom: 6px; }
     .master-subtitle { font-size: 0.8rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 20px; }
 
     .master-meta { list-style: none; }
     .master-meta li { font-size: 0.82rem; color: var(--text-muted); padding: 5px 0; border-bottom: 1px solid var(--border); display: flex; gap: 8px; }
     .master-meta li:last-child { border-bottom: none; }
-    .meta-key { color: var(--gold-dark); min-width: 40px; font-size: 0.75rem; flex-shrink: 0; }
+    .meta-key { color: #73531b; min-width: 40px; font-size: 0.75rem; flex-shrink: 0; }
 
     /* 时间线 */
     .timeline { list-style: none; margin: 24px 0; }
     .tl-item { display: flex; gap: 20px; margin-bottom: 20px; }
-    .tl-year { font-size: 0.8rem; color: var(--gold-dark); min-width: 44px; padding-top: 2px; font-weight: 700; flex-shrink: 0; }
+    .tl-year { font-size: 0.8rem; color: #73531b; min-width: 44px; padding-top: 2px; font-weight: 700; flex-shrink: 0; }
     .tl-content strong { display: block; font-size: 0.92rem; color: var(--ink); margin-bottom: 2px; }
     .tl-content span { font-size: 0.83rem; color: var(--text-muted); }
 
@@ -102,8 +102,8 @@
 
     /* 面包屑 */
     .breadcrumb { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 40px; }
-    .breadcrumb a { color: var(--gold-dark); text-decoration: none; }
-    .breadcrumb a:hover { color: var(--gold); }
+    .breadcrumb a { color: #73531b; text-decoration: underline; text-underline-offset: 3px; }
+    .breadcrumb a:hover { color: var(--ink); }
 
     
     .site-footer, footer {
@@ -143,3 +143,9 @@
     .lang-btn.active { color: #fff; background: rgba(201,168,76,0.18); }
     .lang-sep { color: rgba(201,168,76,0.4); font-size: 0.75rem; }
     @media (max-width: 480px) { .lang-switcher { display: none; } }
+
+    /* The About contact panel uses a light background. */
+    #contact.contact-bar :is(h2, .wechat-id, .wechat-qr-label, .wechat-contact-line, .wechat-contact-line a, .service-notice, .copy-wechat-status),
+    #contact.contact-bar > p { color: var(--ink-soft); }
+    #contact.contact-bar :is(.wechat-contact-kicker, .wechat-contact-line strong) { color: #73531b; }
+    #contact.contact-bar .wechat-contact-line a { text-decoration-color: currentColor; }

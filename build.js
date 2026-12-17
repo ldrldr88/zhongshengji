@@ -610,6 +610,7 @@ function enrichDataForLanguage(data, lang, maps) {
   enriched.brandName = brandNames[lang];
   const schema = { ...enriched.schema, publisher: publisher(lang) };
   if ([].concat(schema['@type']).includes('Article')) {
+    schema.inLanguage = { 'zh-hans': 'zh-CN', 'zh-hant': 'zh-TW', en: 'en' }[lang];
     schema.image = `${BASE_URL}/assets/img/og-default.png`;
   }
   if (schema.author?.['@type'] === 'Person' && ['梁东荣', '梁東榮', 'Liang Dongrong'].includes(schema.author.name)) {

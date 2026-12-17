@@ -20,9 +20,6 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
   <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
 
-  <!-- hreflang -->
-  <link rel="alternate" hreflang="zh-Hans" href="https://www.zhongshengji.vip/{{slug}}/">
-
   <!-- 第五层：VideoObject Schema -->
   <script type="application/ld+json">{{{schemaString}}}</script>
 
@@ -143,7 +140,7 @@
     <p class="reader-guide-note"><strong>阅读说明：</strong>{{readingNote}}</p>
     {{/if}}
     {{#if articleLinks}}
-    <div class="reader-guide-links" aria-label="相关知识文章">
+    <div class="reader-guide-links" role="group" aria-label="相关知识文章">
       <strong>继续了解：</strong>
       {{#each articleLinks}}
       <a href="{{this.url}}">{{this.title}}</a>

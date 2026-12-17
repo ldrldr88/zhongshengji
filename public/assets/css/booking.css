@@ -25,7 +25,7 @@
     .main { max-width: 860px; margin: 0 auto; padding: 72px 6% 96px; }
 
     .breadcrumb { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 48px; }
-    .breadcrumb a { color: var(--gold-dark); text-decoration: none; }
+    .breadcrumb a { color: #73531b; text-decoration: underline; text-underline-offset: 3px; }
 
     h2 { font-size: 1.4rem; color: var(--ink); font-weight: 700; letter-spacing: 0.06em; margin: 60px 0 28px; padding-bottom: 12px; border-bottom: 1px solid var(--border); position: relative; }
     h2::before { content: ''; position: absolute; bottom: -1px; left: 0; width: 40px; height: 2px; background: var(--gold); }
@@ -148,7 +148,7 @@
     .return-card { background: var(--ink-mid); padding: 28px 24px; text-align: center; }
     .return-num { font-size: 1.6rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
     .return-name { font-size: 0.9rem; font-weight: 700; color: var(--gold-light); margin-bottom: 6px; }
-    .return-desc { font-size: 0.78rem; color: rgba(255,255,255,0.45); line-height: 1.7; }
+    .return-desc { font-size: 0.78rem; color: #c9c1af; line-height: 1.7; }
 
     /* 费用汇总 */
     .fee-table { width: 100%; border-collapse: collapse; margin: 24px 0; }
