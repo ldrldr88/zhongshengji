@@ -68,11 +68,6 @@
       "@type": "Person",
       "name": "Liang Dongrong"
     },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Zhong Sheng Ji · Taiwan Zi Xin Ge Service Information",
-      "url": "https://www.zhongshengji.vip"
-    },
     "about": [
       {
         "@type": "Thing",

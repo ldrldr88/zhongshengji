@@ -64,11 +64,6 @@
       "name": "梁東榮",
       "jobTitle": "種生基諮詢聯絡人"
     },
-    "publisher": {
-      "@type": "Organization",
-      "name": "種生基 · 臺灣茲心閣開運會館服務資訊",
-      "url": "https://www.zhongshengji.vip"
-    },
     "about": [
       {
         "@type": "Thing",

@@ -17,6 +17,7 @@
   <title>关于我们 · 林志萦大师 · 林家骅老师 · 台湾兹心阁开运会馆</title>
   <meta name="description" content="台湾兹心阁开运会馆，林志萦大师从业逾30年、荣获全球易学百大人物；林家骅老师经六十四代张天师奏职晋升道家法师。三代传承，梁先生提供咨询，微信NSDG521。">
   <meta name="keywords" content="林志萦大师,林家骅老师,兹心阁开运会馆,台湾风水,种生基大师,梁东荣">
+  <meta property="og:site_name" content="兹心阁">
   <meta property="og:title" content="关于我们 · 台湾兹心阁开运会馆 · 林氏家族三代传承">
   <meta property="og:description" content="林志萦大师、林家骅老师（林易禅）介绍：80年五术家族传承、闾山派正统道法、第64代张天师奏职认证。">
   <meta property="og:url" content="https://www.zhongshengji.vip/about/">
@@ -36,16 +37,7 @@
     "@type": "AboutPage",
     "name": "关于我们 · 台湾兹心阁开运会馆",
     "url": "https://www.zhongshengji.vip/about/",
-    "about": {
-      "@type": "Organization",
-      "name": "台湾兹心阁开运会馆",
-      "foundingDate": "2005",
-      "founder": {"@type": "Person", "name": "林志萦"},
-      "employee": [
-        {"@type": "Person", "name": "林志萦", "jobTitle": "命理家族第二代·创办人"},
-        {"@type": "Person", "name": "林家骅", "jobTitle": "命理家族第三代·道家法师"}
-      ]
-    }
+    "about": {"@id": "https://www.zhongshengji.vip/#organization"}
   }
   </script>
 
@@ -65,7 +57,7 @@
         "name": "林志萦",
         "birthDate": "1958",
         "jobTitle": "兹心阁开运会馆创办人 · 命理家族第二代传人",
-        "worksFor": {"@type": "Organization", "name": "兹心阁开运会馆"},
+        "worksFor": {"@id": "https://www.zhongshengji.vip/#organization"},
         "knowsAbout": ["风水堪舆", "寻龙点穴", "紫微斗数", "子平八字", "铁板神算", "玄空堪舆"],
         "award": ["2006年国际易学联合会全球易学百大人物"],
         "memberOf": [
@@ -88,7 +80,7 @@
         "alternateName": "林易禅",
         "birthDate": "1979",
         "jobTitle": "台湾风水命理家族第三代 · 道教闾山派法师",
-        "worksFor": {"@type": "Organization", "name": "兹心阁开运会馆"},
+        "worksFor": {"@id": "https://www.zhongshengji.vip/#organization"},
         "knowsAbout": ["种生基", "风水堪舆", "道教闾山派科仪", "紫微斗数", "子平八字", "姓名学"],
         "description": "2007年经第六十四代张天师张源先大法师保举奏职入万法宗坛为法师，法名林易禅。曾任高雄世华五术协会监事、卫视台命理节目专任风水讲师、高雄中华狮子会2016-2017年度会长。",
         "author": [{"@type": "Book", "name": "神奇姓名学"}]
@@ -96,12 +88,12 @@
       {
         "@type": "Organization",
         "@id": "https://www.zhongshengji.vip/#organization",
-        "name": "兹心阁开运会馆",
-        "alternateName": ["兹心阁", "种生基·台湾兹心阁开运会馆服务信息"],
+        "name": "兹心阁",
+        "alternateName": ["兹心阁开运会馆", "茲心閣", "Zi Xin Ge"],
         "url": "https://www.zhongshengji.vip",
         "foundingDate": "2005",
         "founder": {"@id": "https://www.zhongshengji.vip/about/#lin-zhiying"},
-        "employee": {"@id": "https://www.zhongshengji.vip/about/#lin-jiahua"},
+        "employee": [{"@id": "https://www.zhongshengji.vip/about/#lin-zhiying"}, {"@id": "https://www.zhongshengji.vip/about/#lin-jiahua"}],
         "description": "台湾五术家族三代传承80年以上，2005年于高雄成立，介绍种生基传统文化服务；服务经历、场地与合作关系请在付款前核实。"
       }
     ]
@@ -230,7 +222,7 @@
     </div>
   </div>
 
-  <h2>咨询联系 · 梁先生</h2>
+  <h2 id="liang-dongrong">咨询联系 · 梁先生</h2>
 
   <div class="auth-box">
     <div class="auth-box-title">◆ 服务联系与预约说明</div>

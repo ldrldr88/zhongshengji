@@ -138,3 +138,26 @@ const serverCard = JSON.parse(fs.readFileSync('./public/.well-known/mcp/server-c
 assert.equal(serverCard.mcp.endpoint, 'https://www.zhongshengji.vip/api/mcp');
 
 console.log('✓ Agent API 与只读 MCP 本地契约测试通过');
+
+const index = JSON.parse(fs.readFileSync('./public/agent-api/content-index.json', 'utf8'));
+const expectedBrands = { 'zh-Hans': '兹心阁', 'zh-Hant': '茲心閣', en: 'Zi Xin Ge' };
+const publisherId = 'https://www.zhongshengji.vip/#organization';
+for (const { url, language } of index.entries) {
+  const html = fs.readFileSync(`./public${new URL(url).pathname}index.html`, 'utf8');
+  const brand = expectedBrands[language];
+  assert.ok(html.includes(`<meta property="og:site_name" content="${brand}">`), url);
+  assert.doesNotMatch(html, /慈心[阁閣]|Tzu[ -]?Hsin[ -]?Ge/i, url);
+  let hasOrganization = false;
+  for (const [, source] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    JSON.parse(source, (_, node) => {
+      if (node?.publisher) assert.equal(node.publisher['@id'], publisherId, url);
+      if (node?.['@id'] === publisherId && node.name) {
+        assert.equal(node.name, brand, url);
+        hasOrganization = true;
+      }
+      return node;
+    });
+  }
+  assert.ok(hasOrganization, url);
+}
+console.log(`✓ 已核对 ${index.entries.length} 页的品牌名和机构标识`);

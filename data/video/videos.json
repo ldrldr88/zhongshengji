@@ -2,10 +2,10 @@
   "slug": "videos",
   "pageTag": "视频中心",
   "metaTitle": "种生基视频中心·林家驊官方视频·全程仪式见证",
-  "metaDescription": "慈心阁林家驊種生基官方YouTube频道视频合集：关于我们介绍、客户全程种生基视频见证、龙穴土地实录、24个常见疑问解答，所有视频公开透明。微信NSDG521。",
+  "metaDescription": "兹心阁林家驊老师种生基视频合集：关于我们介绍、客户全程种生基视频见证、龙穴土地实录、24个常见疑问解答，所有视频公开透明。微信NSDG521。",
   "metaKeywords": "种生基视频,种生基全程视频,林家驊种生基,种生基客户见证视频,种生基YouTube",
   "h1": "种生基官方视频中心",
-  "heroSub": "慈心阁林家驊官方YouTube频道 · 全程仪式透明可查 · 客户真实见证",
+  "heroSub": "兹心阁林家驊老师的 YouTube 视频 · 全程仪式透明可查 · 客户真实见证",
   "mainVideoId": "MxzwXcxO-r8",
   "chapters": null,
   "videoGrid": [
@@ -77,12 +77,7 @@
     "@type": "CollectionPage",
     "name": "种生基官方视频中心",
     "url": "https://www.zhongshengji.vip/videos/",
-    "description": "慈心阁林家驊種生基官方YouTube频道视频合集",
-    "publisher": {
-      "@type": "Organization",
-      "name": "慈心阁林家驊種生基",
-      "url": "https://www.zhongshengji.vip"
-    },
+    "description": "兹心阁林家驊老师种生基视频合集",
     "uploadDate": "2025-12-17T19:54:58-08:00",
     "duration": "PT3M10S"
   }

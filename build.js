@@ -6,6 +6,17 @@ const Handlebars = require('handlebars');
 const BASE_URL = 'https://www.zhongshengji.vip';
 const PUBLIC_DIR = './public';
 const contentEntries = [];
+const brandNames = { 'zh-hans': '兹心阁', 'zh-hant': '茲心閣', en: 'Zi Xin Ge' };
+
+// Articles and videos share one publisher across languages.
+function publisher(lang) {
+  return {
+    '@type': 'Organization',
+    '@id': `${BASE_URL}/#organization`,
+    name: brandNames[lang],
+    url: BASE_URL,
+  };
+}
 
 const templates = {
   'zh-hans': Handlebars.compile(fs.readFileSync('./templates/page-zh-hans.html', 'utf-8')),
@@ -574,7 +585,12 @@ function enrichDataForLanguage(data, lang, maps) {
     enriched.slugEn = reciprocalEn || '';
   }
 
-  enriched.schemaString = JSON.stringify(enriched.schema || {}, null, 2);
+  enriched.brandName = brandNames[lang];
+  const schema = { ...enriched.schema, publisher: publisher(lang) };
+  if (schema.author?.['@type'] === 'Person' && ['梁东荣', '梁東榮', 'Liang Dongrong'].includes(schema.author.name)) {
+    schema.author = { ...schema.author, '@id': `${BASE_URL}/about/#liang-dongrong` };
+  }
+  enriched.schemaString = JSON.stringify(schema, null, 2);
   enriched.faqItems = extractFaqItems(enriched.schema);
   enriched.lang = lang;
 
@@ -703,9 +719,15 @@ function build() {
     const faqItems = Array.isArray(rawData.faqItems) && rawData.faqItems.length > 0
       ? rawData.faqItems
       : extractFaqItems(rawData.schema);
-    const schema = addFaqSchema(baseSchema, faqItems);
+    // For an ItemList, attribute the containing page rather than the list itself.
+    const videoPublisher = publisher('zh-hans');
+    const publishedSchema = baseSchema['@type'] === 'ItemList'
+      ? { ...baseSchema, mainEntityOfPage: { '@type': 'CollectionPage', url: baseSchema.url, publisher: videoPublisher } }
+      : { ...baseSchema, publisher: videoPublisher };
+    const schema = addFaqSchema(publishedSchema, faqItems);
     const data = {
       ...rawData,
+      brandName: brandNames['zh-hans'],
       schemaString: JSON.stringify(schema, null, 2),
       faqItems,
       videoDirectory: rawData.slug === 'videos' ? videoDirectory : [],
