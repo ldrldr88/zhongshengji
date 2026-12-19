@@ -276,3 +276,23 @@ for (const root of Object.keys(homepageHeadings)) {
   }
 }
 console.log('✓ 三语邀请函、12 个收款入口和说明会页索引设置验证通过');
+
+assert.ok(!briefing.includes('anniversary-banner'));
+let bannerCount = 0;
+for (const file of fs.readdirSync('./public', { recursive: true })) {
+  if (!file.endsWith('.html') || '/' + file === briefingPath + 'index.html') continue;
+  const html = fs.readFileSync('./public/' + file, 'utf8');
+  const lang = html.match(/<html lang="([^"]+)"/)[1].toLowerCase();
+  const landing = { 'zh-cn': '/anniversary/', 'zh-tw': '/zh-tw/anniversary/', en: '/en/anniversary/' }[lang];
+  const href = '/' + file === landing + 'index.html' ? '#s06' : landing;
+  const banners = [...html.matchAll(/<a class="anniversary-banner" href="([^"]+)">([\s\S]*?)<\/a>/g)];
+  assert.equal(banners.length, 1, file);
+  assert.equal(banners[0][1], href, file);
+  if (href === '#s06') assert.ok(html.includes('id="s06"'), file);
+  for (const size of ['mobile', 'desktop']) {
+    const asset = `/assets/img/anniversary-banner/${lang}-${size}.webp`;
+    assert.ok(banners[0][2].includes('"' + asset + '"') && fs.existsSync('./public' + asset), file);
+  }
+  bannerCount++;
+}
+console.log(`✓ ${bannerCount} 个页面的横幅、语言、跳转和付款后排除规则验证通过`);

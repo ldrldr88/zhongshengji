@@ -137,7 +137,48 @@ function htmlToMarkdown(html) {
     .trim() + '\n';
 }
 
-function writeMarkdownRepresentations() {
+// Static pages survive rebuilds. Strip the previous placement before rendering
+// both the HTML and its ad-free Markdown representation.
+function withoutBanner(html) {
+  return html.replace(/<style data-anniversary-banner>[\s\S]*?<\/style>\n?/g, '')
+    .replace(/<!-- anniversary-banner -->[\s\S]*?<!-- \/anniversary-banner -->\n?/g, '');
+}
+
+const bannerLabels = {
+  'zh-cn': '种生基引入中国大陆10周年 · 特别回馈 · 梁东荣 · 点击查看线上说明会',
+  'zh-tw': '種生基引入中國大陸10週年 · 特別回饋 · 梁東榮 · 點擊查看線上說明會',
+  en: '10 Years Since Sheng Ji Came to Mainland China · A Special Thank You · Liang Dongrong · See Briefing Details',
+};
+
+function placeBanner(html, file) {
+  const root = file.startsWith('en/') ? '/en/' : file.startsWith('zh-tw/') ? '/zh-tw/' : '/';
+  const language = root === '/' ? 'zh-cn' : root.slice(1, -1);
+  const landing = root + 'anniversary/';
+  const href = '/' + file === landing + 'index.html' ? '#s06' : landing;
+  const image = '/assets/img/anniversary-banner/' + language;
+  const banner = `<!-- anniversary-banner --><a class="anniversary-banner" href="${href}"><picture>
+  <source media="(max-width: 760px)" srcset="${image}-mobile.webp" width="1287" height="975">
+  <img src="${image}-desktop.webp" width="1952" height="640" fetchpriority="high" alt="${bannerLabels[language]}">
+</picture></a><!-- /anniversary-banner -->\n`;
+  // Only the home, video, about and booking layouts have a fixed top bar.
+  const fixed = html.includes('<nav class="nav">');
+  const home = '/' + file === root + 'index.html';
+  const video = file.startsWith('video-') || file.startsWith('videos/');
+  const style = `<style data-anniversary-banner>
+.anniversary-banner,.anniversary-banner picture,.anniversary-banner img{display:block;width:100%;height:auto}
+.anniversary-banner:hover{filter:brightness(1.06)}
+.anniversary-banner:focus-visible{outline:4px solid white;outline-offset:-5px}
+${fixed ? 'body{padding-top:62px}' : ''}
+${home ? '.anniversary-banner+.hero{min-height:auto;padding-top:66px}@media(max-width:760px){.anniversary-banner+.hero{padding-top:46px}}' : ''}
+${fixed && !home ? '.anniversary-banner+.page-hero{padding-top:' + (video ? 34 : 58) + 'px}' : ''}
+</style>\n`.replace(/\n+/g, '\n');
+  const headEnd = html.includes('</head>') ? '</head>' : '<body>';
+  const anchor = home || href === '#s06' || !html.includes('</nav>') ? '<main>' : '</nav>';
+  if (!html.includes(anchor) || !html.includes(headEnd)) throw new Error('Missing banner position: ' + file);
+  return html.replace(headEnd, style + headEnd).replace(anchor, anchor + banner);
+}
+
+function writePageRepresentations() {
   const stack = [PUBLIC_DIR];
   let count = 0;
 
@@ -147,8 +188,14 @@ function writeMarkdownRepresentations() {
       const fullPath = path.join(dir, entry.name);
       if (entry.isDirectory()) {
         stack.push(fullPath);
-      } else if (entry.name === 'index.html') {
-        const html = fs.readFileSync(fullPath, 'utf-8');
+      } else if (entry.name.endsWith('.html')) {
+        const file = path.relative(PUBLIC_DIR, fullPath).split(path.sep).join('/');
+        if (file === 'anniversary/watch/index.html') return;
+        const original = fs.readFileSync(fullPath, 'utf-8');
+        const html = withoutBanner(original);
+        const rendered = placeBanner(html, file);
+        if (rendered !== original) fs.writeFileSync(fullPath, rendered);
+        if (entry.name !== 'index.html') return;
         if (/name=["']robots["'][^>]+noindex/i.test(html)) return;
         fs.writeFileSync(path.join(dir, 'index.md'), htmlToMarkdown(html));
         count += 1;
@@ -900,7 +947,7 @@ ${uniquePages.map(sitemapEntry).join('\n')}
   fs.writeFileSync('./public/sitemap.xml', sitemapXml);
   console.log(`\n✓ sitemap.xml 已更新（${uniquePages.length} 个 URL）`);
   writeAgentResources();
-  const markdownCount = writeMarkdownRepresentations();
+  const markdownCount = writePageRepresentations();
   console.log(`✓ AI 公开内容索引已更新（${contentEntries.length} 条）`);
   console.log(`✓ Markdown 表示已更新（${markdownCount} 个页面）`);
   console.log('✓ 完成！');
