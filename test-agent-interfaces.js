@@ -284,15 +284,17 @@ for (const file of fs.readdirSync('./public', { recursive: true })) {
   const html = fs.readFileSync('./public/' + file, 'utf8');
   const lang = html.match(/<html lang="([^"]+)"/)[1].toLowerCase();
   const landing = { 'zh-cn': '/anniversary/', 'zh-tw': '/zh-tw/anniversary/', en: '/en/anniversary/' }[lang];
-  const href = '/' + file === landing + 'index.html' ? '#s06' : landing;
+  if ('/' + file === landing + 'index.html') {
+    assert.ok(!html.includes('anniversary-banner'), file);
+    continue;
+  }
   const banners = [...html.matchAll(/<a class="anniversary-banner" href="([^"]+)">([\s\S]*?)<\/a>/g)];
   assert.equal(banners.length, 1, file);
-  assert.equal(banners[0][1], href, file);
-  if (href === '#s06') assert.ok(html.includes('id="s06"'), file);
+  assert.equal(banners[0][1], landing, file);
   for (const size of ['mobile', 'desktop']) {
     const asset = `/assets/img/anniversary-banner/${lang}-${size}.webp`;
     assert.ok(banners[0][2].includes('"' + asset + '"') && fs.existsSync('./public' + asset), file);
   }
   bannerCount++;
 }
-console.log(`✓ ${bannerCount} 个页面的横幅、语言、跳转和付款后排除规则验证通过`);
+console.log(`✓ ${bannerCount} 页横幅及跳转验证通过，三语预约页和付款后的观看页均无横幅`);

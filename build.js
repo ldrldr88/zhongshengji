@@ -153,8 +153,8 @@ const bannerLabels = {
 function placeBanner(html, file) {
   const root = file.startsWith('en/') ? '/en/' : file.startsWith('zh-tw/') ? '/zh-tw/' : '/';
   const language = root === '/' ? 'zh-cn' : root.slice(1, -1);
-  const landing = root + 'anniversary/';
-  const href = '/' + file === landing + 'index.html' ? '#s06' : landing;
+  const href = root + 'anniversary/';
+  if ('/' + file === href + 'index.html') return html;
   const image = '/assets/img/anniversary-banner/' + language;
   const banner = `<!-- anniversary-banner --><a class="anniversary-banner" href="${href}"><picture>
   <source media="(max-width: 760px)" srcset="${image}-mobile.webp" width="1287" height="975">
@@ -173,7 +173,7 @@ ${home ? '.anniversary-banner+.hero{min-height:auto;padding-top:66px}@media(max-
 ${fixed && !home ? '.anniversary-banner+.page-hero{padding-top:' + (video ? 34 : 58) + 'px}' : ''}
 </style>\n`.replace(/\n+/g, '\n');
   const headEnd = html.includes('</head>') ? '</head>' : '<body>';
-  const anchor = home || href === '#s06' || !html.includes('</nav>') ? '<main>' : '</nav>';
+  const anchor = home || !html.includes('</nav>') ? '<main>' : '</nav>';
   if (!html.includes(anchor) || !html.includes(headEnd)) throw new Error('Missing banner position: ' + file);
   return html.replace(headEnd, style + headEnd).replace(anchor, anchor + banner);
 }
