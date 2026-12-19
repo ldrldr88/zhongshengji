@@ -251,3 +251,28 @@ for (const { url, description } of index.entries) {
   }
 }
 console.log('✓ 文章配图、视频结构化数据和网站地图验证通过');
+
+const briefingPath = '/anniversary/watch/';
+const checkout = 'https://buy.stripe.com/fZudRbbnKghp2xJfQm6oo00';
+const briefing = fs.readFileSync('./public' + briefingPath + 'index.html', 'utf8');
+assert.match(briefing, /name="robots" content="noindex/);
+assert.ok(!sitemap.includes(briefingPath));
+assert.ok(!index.entries.some(entry => entry.url.includes(briefingPath)));
+assert.ok(!briefing.includes(checkout));
+for (const root of Object.keys(homepageHeadings)) {
+  const landing = root + 'anniversary/';
+  const page = fs.readFileSync('./public' + landing + 'index.html', 'utf8');
+  assert.ok(fs.readFileSync('./public' + root + 'index.html', 'utf8').includes('href="' + landing + '"'));
+  assert.ok(sitemap.includes('<loc>' + site + landing + '</loc>'));
+  assert.equal((page.match(/class="chapter"/g) || []).length, 9);
+  const buttons = [...page.matchAll(/<div class="notice">([^<]+)<a href="mailto:[^"]+">[^<]+<\/a><\/div><a class="book" href="([^"]+)"/g)];
+  assert.equal(buttons.length, 4);
+  for (const [, notice, href] of buttons) {
+    assert.match(notice, /待更新|尚未上架|not yet available/);
+    assert.equal(href, checkout);
+  }
+  for (const target of Object.keys(homepageHeadings)) {
+    assert.ok(alternates.get(site + landing).includes(site + target + 'anniversary/'));
+  }
+}
+console.log('✓ 三语邀请函、12 个收款入口和说明会页索引设置验证通过');

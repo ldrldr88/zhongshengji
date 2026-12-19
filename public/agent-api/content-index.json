@@ -1,15 +1,36 @@
 {
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
-  "generatedAt": "2026-12-17T00:00:00.000Z",
-  "total": 104,
+  "generatedAt": "2026-12-19T00:00:00.000Z",
+  "total": 107,
   "entries": [
+    {
+      "language": "zh-Hans",
+      "title": "种生基十周年特别回馈｜线上专场说明会",
+      "description": "2027年1月种生基十周年线上说明会，介绍小生基、种生基、五年期及终身版方案与费用。US$15 预订，完整视频待更新，退款请邮件联系。",
+      "url": "https://www.zhongshengji.vip/anniversary/",
+      "updated": "2026-12-19"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "種生基十週年特別回饋｜線上專場說明會",
+      "description": "2027年1月種生基十週年線上說明會，介紹小生基、種生基、五年期及終身版方案與費用。US$15 預訂，完整影片尚未上架，退款請寄信聯絡。",
+      "url": "https://www.zhongshengji.vip/zh-tw/anniversary/",
+      "updated": "2026-12-19"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji 10th Anniversary Online Briefing | January 2027",
+      "description": "Explore Xiao Sheng Ji, five-year and lifetime options and anniversary fees. US$15 preorder. The recording is coming soon. Request a refund by email.",
+      "url": "https://www.zhongshengji.vip/en/anniversary/",
+      "updated": "2026-12-19"
+    },
     {
       "language": "zh-Hans",
       "title": "种生基 · 台湾风水世家三代传承 · 道家正统 · 富贵双全龙穴",
       "description": "台湾兹心阁林志萦大师、林家骅老师主持种生基，三代传承道家正统，富贵双全龙穴。势能突破计划人民币7.2万元（服务期限5年），终身势能布局人民币50万元（服务期限终身），微信NSDG521联系梁先生。",
       "url": "https://www.zhongshengji.vip/",
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "language": "zh-Hans",
@@ -30,14 +51,14 @@
       "title": "種生基 · 台灣風水世家三代傳承 · 道家正統 · 富貴雙全龍穴",
       "description": "台灣茲心閣林志萦大師、林家驊老師主持種生基，三代傳承道家正統，富貴雙全龍穴。勢能突破計劃人民幣7.2萬元（服務期限5年），終身勢能佈局人民幣50萬元（服務期限終身），微信NSDG521聯繫梁先生。",
       "url": "https://www.zhongshengji.vip/zh-tw/",
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "language": "en",
       "title": "Sheng Ji Taoist Ritual · Taiwan Dragon Vein Feng Shui",
       "description": "Learn about Sheng Ji, the Taoist living tomb ritual, Taiwan dragon vein Feng Shui, pricing, process, benefits and master lineage.",
       "url": "https://www.zhongshengji.vip/en/",
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "language": "zh-Hans",

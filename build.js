@@ -51,6 +51,13 @@ const LANG_CONFIG = {
 };
 
 const staticPages = [
+  ...Object.values(LANG_CONFIG).map(({ outPrefix, hreflang }) => ({
+    loc: `/${outPrefix}anniversary/`,
+    file: `./public/${outPrefix}anniversary/index.html`,
+    language: hreflang,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
   { loc: '/', file: './public/index.html', priority: '1.0', changefreq: 'weekly' },
   { loc: '/about/', file: './public/about/index.html', priority: '0.8', changefreq: 'monthly' },
   { loc: '/yuyue/', file: './public/yuyue/index.html', priority: '0.9', changefreq: 'monthly' },
@@ -718,7 +725,7 @@ function build() {
         lastmod: fs.statSync(page.file).mtime.toISOString().slice(0, 10),
       });
       contentEntries.push({
-        language: page.loc === '/en/' ? 'en' : page.loc === '/zh-tw/' ? 'zh-Hant' : 'zh-Hans',
+        language: page.language || (page.loc === '/en/' ? 'en' : page.loc === '/zh-tw/' ? 'zh-Hant' : 'zh-Hans'),
         title: meta.title,
         description: meta.description,
         url: `${BASE_URL}${page.loc}`,
