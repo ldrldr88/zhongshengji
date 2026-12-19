@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>种生基十周年线上说明会</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#fcf7ec;color:#581416;font:16px/1.65 system-ui,sans-serif}
+    header,main{margin:auto;width:min(92%,940px)}header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #d6c4aa}
+    nav{display:flex;gap:12px}button{color:inherit;background:none;border:none;font:inherit;font-size:14px;padding:5px;cursor:pointer}button[aria-pressed=true]{border-bottom:2px solid #952c20}
+    main{text-align:center;padding:clamp(30px,6vw,72px) 0}h1,b{font-family:Georgia,'Songti SC',serif}h1{font-size:clamp(23px,3.7vw,40px);line-height:1.3;margin:0 auto 28px;text-wrap:balance}
+    .screen{aspect-ratio:16/9;display:grid;place-content:center;background:linear-gradient(#50070999,#450504aa),url('/assets/img/anniversary.jpg') center/cover;color:#fff3dc;border:1px solid #985c2e;padding:16px}
+    .screen strong{font-size:clamp(18px,3vw,28px)}.screen span{font-size:14px;margin-top:8px}p{max-width:660px;margin:24px auto 0;font-size:15px}a{color:inherit;text-underline-offset:4px}header a{text-decoration:none}
+    @media(max-width:480px){nav{gap:3px}header{font-size:15px}.screen{padding:12px}}
+  </style>
+</head>
+<body>
+  <header><a id="back" href="/"><b>种生基 · 十周年</b></a><nav aria-label="Language"><button lang="zh-CN" data-lang="zh-CN">简体</button><button lang="zh-TW" data-lang="zh-TW">繁體</button><button lang="en" data-lang="en">EN</button></nav></header>
+  <main>
+    <h1>种生基十周年线上说明会</h1>
+    <!-- Replace only the placeholder when the approved, access-controlled player is ready. -->
+    <div class="screen"><strong>完整视频待更新</strong><span>请收藏本页，稍后回来观看。</span></div>
+    <p><span id="help">如已支付 US$15，请勿重复付款。如需查询预约或申请原路全额退款，请联系梁先生。</span><br><a href="mailto:liangdongrong@gmail.com">liangdongrong@gmail.com</a></p>
+  </main>
+  <script>
+    const copy = {
+      'zh-CN':['/','种生基 · 十周年','种生基十周年线上说明会','完整视频待更新','请收藏本页，稍后回来观看。','如已支付 US$15，请勿重复付款。如需查询预约或申请原路全额退款，请联系梁先生。'],
+      'zh-TW':['/zh-tw/','種生基 · 十週年','種生基十週年線上說明會','完整影片待更新','請收藏本頁，稍後回來觀看。','如已支付 US$15，請勿重複付款。如需查詢預約或申請原付款方式全額退款，請聯絡梁先生。'],
+      en:['/en/','Sheng Ji · 10 years','Sheng Ji 10th Anniversary Online Briefing','Full recording coming soon','Bookmark this page and return later to watch.','If you’ve paid US$15, please don’t pay again. To check your reservation or request a full refund to your original payment method, email Mr. Liang.']
+    };
+    function render(lang){
+      const [url,brand,title,status,note,help]=copy[lang];
+      document.documentElement.lang=lang;
+      document.title=title;
+      document.querySelector('#back').href=url;
+      for(const [selector,content] of Object.entries({'header b':brand,h1:title,'.screen strong':status,'.screen span':note,'#help':help})) document.querySelector(selector).textContent=content;
+      document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+      try{localStorage.setItem('anniversary-language',lang)}catch{}
+    }
+    let lang;
+    try{lang=localStorage.getItem('anniversary-language')}catch{}
+    render(Object.hasOwn(copy,lang)?lang:/^zh-(TW|HK|MO|Hant)/i.test(navigator.language)?'zh-TW':/^zh/i.test(navigator.language)?'zh-CN':'en');
+    document.querySelectorAll('button').forEach(b=>b.onclick=()=>render(b.dataset.lang));
+  </script>
+</body>
+</html>
