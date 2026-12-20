@@ -268,7 +268,7 @@ for (const root of Object.keys(homepageHeadings)) {
   const buttons = [...page.matchAll(/<div class="notice">([^<]+)<a href="mailto:[^"]+">[^<]+<\/a><\/div><a class="book" href="([^"]+)"/g)];
   assert.equal(buttons.length, 4);
   for (const [, notice, href] of buttons) {
-    assert.match(notice, /简体中文版|簡體中文版|Simplified Chinese only/);
+    assert.ok(notice.includes({'/':'简体中文版','/zh-tw/':'繁體中文版','/en/':'English recording'}[root]), landing);
     assert.equal(href, checkout);
   }
   for (const target of Object.keys(homepageHeadings)) {
@@ -278,7 +278,11 @@ for (const root of Object.keys(homepageHeadings)) {
 console.log('✓ 三语邀请函、12 个收款入口和说明会页索引设置验证通过');
 
 assert.ok(!briefing.includes('anniversary-banner'));
-assert.ok(briefing.includes('youtube.com/embed/FPEynhlNfkA?'));
+const guestScript = fs.readFileSync('./public/assets/js/anniversary-guest.js', 'utf8');
+for (const [lang, id] of [['zh-CN','FPEynhlNfkA'],['zh-TW','ogPnQglfBao'],['en','zqnXZnqWiHc']]) {
+  assert.ok(guestScript.split('\n').some(line => line.includes(lang === 'en' ? 'en: {' : "'" + lang + "': {") && line.includes("videoId:'" + id + "'")), lang);
+  assert.ok(briefing.includes('https://youtu.be/' + id));
+}
 assert.ok(briefing.includes('href="https://buy.stripe.com/bJe14pajG0ir8W78nU6oo01"'));
 assert.match(briefing, /id="refund"[^>]*href="mailto:liangdongrong@gmail\.com/);
 const thanksPath = '/anniversary/thanks/';
