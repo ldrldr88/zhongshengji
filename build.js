@@ -190,7 +190,7 @@ function writePageRepresentations() {
         stack.push(fullPath);
       } else if (entry.name.endsWith('.html')) {
         const file = path.relative(PUBLIC_DIR, fullPath).split(path.sep).join('/');
-        if (file === 'anniversary/watch/index.html') return;
+        if (file === 'anniversary/watch/index.html' || file === 'anniversary/thanks/index.html') return;
         const original = fs.readFileSync(fullPath, 'utf-8');
         const html = withoutBanner(original);
         const rendered = placeBanner(html, file);

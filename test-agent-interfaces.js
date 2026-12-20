@@ -268,7 +268,7 @@ for (const root of Object.keys(homepageHeadings)) {
   const buttons = [...page.matchAll(/<div class="notice">([^<]+)<a href="mailto:[^"]+">[^<]+<\/a><\/div><a class="book" href="([^"]+)"/g)];
   assert.equal(buttons.length, 4);
   for (const [, notice, href] of buttons) {
-    assert.match(notice, /待更新|尚未上架|not yet available/);
+    assert.match(notice, /简体中文版|簡體中文版|Simplified Chinese only/);
     assert.equal(href, checkout);
   }
   for (const target of Object.keys(homepageHeadings)) {
@@ -278,9 +278,18 @@ for (const root of Object.keys(homepageHeadings)) {
 console.log('✓ 三语邀请函、12 个收款入口和说明会页索引设置验证通过');
 
 assert.ok(!briefing.includes('anniversary-banner'));
+assert.ok(briefing.includes('youtube.com/embed/FPEynhlNfkA?'));
+assert.ok(briefing.includes('href="https://buy.stripe.com/bJe14pajG0ir8W78nU6oo01"'));
+assert.match(briefing, /id="refund"[^>]*href="mailto:liangdongrong@gmail\.com/);
+const thanksPath = '/anniversary/thanks/';
+const thanks = fs.readFileSync('./public' + thanksPath + 'index.html', 'utf8');
+assert.match(thanks, /name="robots" content="noindex/);
+assert.ok(!sitemap.includes(thanksPath) && !index.entries.some(entry => entry.url.includes(thanksPath)));
+assert.ok(!thanks.includes('anniversary-banner') && !thanks.includes('buy.stripe.com'));
+for (const value of ['mailto:liangdongrong@gmail.com', 'tel:+8615900707424', 'NSDG521', '返回官网']) assert.ok(thanks.includes(value));
 let bannerCount = 0;
 for (const file of fs.readdirSync('./public', { recursive: true })) {
-  if (!file.endsWith('.html') || '/' + file === briefingPath + 'index.html') continue;
+  if (!file.endsWith('.html') || [briefingPath, thanksPath].some(p => '/' + file === p + 'index.html')) continue;
   const html = fs.readFileSync('./public/' + file, 'utf8');
   const lang = html.match(/<html lang="([^"]+)"/)[1].toLowerCase();
   const landing = { 'zh-cn': '/anniversary/', 'zh-tw': '/zh-tw/anniversary/', en: '/en/anniversary/' }[lang];
