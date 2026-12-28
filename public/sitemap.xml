@@ -3,13 +3,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.zhongshengji.vip/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/about/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -48,6 +48,12 @@
     <lastmod>2026-09-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.zhongshengji.vip/en/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/en/sheng-ji-before-major-decisions/</loc>
@@ -158,6 +164,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/en/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/en/what-is-zhong-sheng-ji/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -194,6 +206,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/qiyejia-jiazu-chuancheng-zhong-sheng-ji/</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -204,6 +222,12 @@
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.zhongshengji.vip/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/video-24-wenti/</loc>
@@ -627,15 +651,21 @@
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/yuyue/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/zh-tw/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.zhongshengji.vip/zh-tw/about/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/zh-tw/anniversary/</loc>
@@ -668,6 +698,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/zh-tw/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/zh-tw/qiyejia-jiazu-chuancheng-zhong-sheng-ji/</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -680,6 +716,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.zhongshengji.vip/zh-tw/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://www.zhongshengji.vip/zh-tw/xianggang-zhong-sheng-ji/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -690,6 +732,12 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.zhongshengji.vip/zh-tw/yuyue/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-duojiu-jian-xiao/</loc>

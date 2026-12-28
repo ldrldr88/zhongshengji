@@ -1,8 +1,8 @@
 {
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
-  "generatedAt": "2026-12-20T00:00:00.000Z",
-  "total": 107,
+  "generatedAt": "2026-12-28T00:00:00.000Z",
+  "total": 115,
   "entries": [
     {
       "language": "zh-Hans",
@@ -30,35 +30,91 @@
       "title": "种生基 · 台湾风水世家三代传承 · 道家正统 · 富贵双全龙穴",
       "description": "台湾兹心阁林志萦大师、林家骅老师主持种生基，三代传承道家正统，富贵双全龙穴。势能突破计划人民币7.2万元（服务期限5年），终身势能布局人民币50万元（服务期限终身），微信NSDG521联系梁先生。",
       "url": "https://www.zhongshengji.vip/",
-      "updated": "2026-12-19"
+      "updated": "2026-12-28"
     },
     {
       "language": "zh-Hans",
       "title": "关于我们 · 林志萦大师 · 林家骅老师 · 台湾兹心阁开运会馆",
       "description": "台湾兹心阁开运会馆，林志萦大师从业逾30年、荣获全球易学百大人物；林家骅老师经六十四代张天师奏职晋升道家法师。三代传承，梁先生提供咨询，微信NSDG521。",
       "url": "https://www.zhongshengji.vip/about/",
-      "updated": "2026-12-19"
+      "updated": "2026-12-28"
     },
     {
       "language": "zh-Hans",
       "title": "预约种生基流程 · 七步完成 · 联系梁东荣微信NSDG521",
       "description": "种生基预约七步流程：加微信NSDG521联系梁先生→付人民币1万元订金→邮寄物料包→付尾款寄物品→统一寄台湾→择日法会→三样物品回寄。24小时可咨询。",
       "url": "https://www.zhongshengji.vip/yuyue/",
-      "updated": "2026-12-19"
+      "updated": "2026-12-28"
     },
     {
       "language": "zh-Hant",
       "title": "種生基 · 台灣風水世家三代傳承 · 道家正統 · 富貴雙全龍穴",
-      "description": "台灣茲心閣林志萦大師、林家驊老師主持種生基，三代傳承道家正統，富貴雙全龍穴。勢能突破計劃人民幣7.2萬元（服務期限5年），終身勢能佈局人民幣50萬元（服務期限終身），微信NSDG521聯繫梁先生。",
+      "description": "台灣茲心閣林志縈大師、林家驊老師主持種生基，三代傳承道家正統，富貴雙全龍穴。勢能突破計劃人民幣7.2萬元（服務期限5年），終身勢能佈局人民幣50萬元（服務期限終身），微信NSDG521聯繫梁先生。",
       "url": "https://www.zhongshengji.vip/zh-tw/",
-      "updated": "2026-12-19"
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "關於我們 · 林志縈大師 · 林家驊老師 · 台灣茲心閣開運會館",
+      "description": "台灣茲心閣開運會館，林志縈大師從業逾30年、榮獲全球易學百大人物；林家驊老師經六十四代張天師奏職晉升道家法師。三代傳承，梁先生提供諮詢，微信NSDG521。",
+      "url": "https://www.zhongshengji.vip/zh-tw/about/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "預約種生基流程 · 七步完成 · 聯絡梁東榮微信NSDG521",
+      "description": "種生基預約七步流程：加微信NSDG521聯絡梁先生→付人民幣1萬元訂金→郵寄物料包→付尾款寄物品→統一寄台灣→擇日法會→三樣物品回寄。24小時可諮詢。",
+      "url": "https://www.zhongshengji.vip/zh-tw/yuyue/",
+      "updated": "2026-12-28"
     },
     {
       "language": "en",
       "title": "Sheng Ji Taoist Ritual · Taiwan Dragon Vein Feng Shui",
       "description": "Learn about Sheng Ji, the Taoist living tomb ritual, Taiwan dragon vein Feng Shui, pricing, process, benefits and master lineage.",
       "url": "https://www.zhongshengji.vip/en/",
-      "updated": "2026-12-19"
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "隐私政策 · 种生基网站",
+      "description": "种生基网站隐私政策：咨询与预约信息、个人材料跨境转寄、保存与删除、Google Analytics 与 Cookie 说明。联系梁东荣，微信NSDG521。",
+      "url": "https://www.zhongshengji.vip/privacy/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "服务条款 · 种生基网站",
+      "description": "种生基网站服务条款：传统文化服务性质与不承诺结果、方案费用与订金、预约交付、改期退款以书面约定为准、个人材料安全要求。",
+      "url": "https://www.zhongshengji.vip/terms/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "隱私政策 · 種生基網站",
+      "description": "種生基網站隱私政策：諮詢與預約資訊、個人材料跨境轉寄、保存與刪除、Google Analytics 與 Cookie 說明。聯絡梁東榮，微信NSDG521。",
+      "url": "https://www.zhongshengji.vip/zh-tw/privacy/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "服務條款 · 種生基網站",
+      "description": "種生基網站服務條款：傳統文化服務性質與不承諾結果、方案費用與訂金、預約交付、改期退款以書面約定為準、個人材料安全要求。",
+      "url": "https://www.zhongshengji.vip/zh-tw/terms/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "en",
+      "title": "Privacy Policy | Sheng Ji Website",
+      "description": "Privacy policy for zhongshengji.vip: enquiry and booking information, cross-border forwarding of personal materials, retention and deletion, Google Analytics and cookies. Contact Liang Dongrong, WeChat NSDG521.",
+      "url": "https://www.zhongshengji.vip/en/privacy/",
+      "updated": "2026-12-28"
+    },
+    {
+      "language": "en",
+      "title": "Terms of Service | Sheng Ji Website",
+      "description": "Terms of service for zhongshengji.vip: traditional cultural service with no outcome promised, plan fees and deposit, booking and delivery, rescheduling and refunds as agreed in writing, personal-materials safety requirements.",
+      "url": "https://www.zhongshengji.vip/en/terms/",
+      "updated": "2026-12-28"
     },
     {
       "language": "zh-Hans",

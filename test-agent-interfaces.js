@@ -163,7 +163,7 @@ for (const { url, language } of index.entries) {
 console.log(`✓ 已核对 ${index.entries.length} 页的品牌名和机构标识`);
 
 const site = 'https://www.zhongshengji.vip';
-const homepageHeadings = { '/': '种生基', '/zh-tw/': '種生基', '/en/': 'Sheng Ji 生基' };
+const homepageHeadings = { '/': '种生基台湾风水世家三代传承', '/zh-tw/': '種生基台灣風水世家三代傳承', '/en/': 'Zhong Sheng Ji The Ancient Taoist Living Tomb Ritual · Traditions in Taiwan' };
 const sectionLabels = {};
 for (const [path, title] of Object.entries(homepageHeadings)) {
   const html = fs.readFileSync(`./public${path}index.html`, 'utf8');
@@ -293,7 +293,7 @@ assert.ok(!thanks.includes('anniversary-banner') && !thanks.includes('buy.stripe
 for (const value of ['mailto:liangdongrong@gmail.com', 'tel:+8615900707424', 'NSDG521', '返回官网']) assert.ok(thanks.includes(value));
 let bannerCount = 0;
 for (const file of fs.readdirSync('./public', { recursive: true })) {
-  if (!file.endsWith('.html') || [briefingPath, thanksPath].some(p => '/' + file === p + 'index.html')) continue;
+  if (!file.endsWith('.html') || file === '404.html' || [briefingPath, thanksPath].some(p => '/' + file === p + 'index.html')) continue;
   const html = fs.readFileSync('./public/' + file, 'utf8');
   const lang = html.match(/<html lang="([^"]+)"/)[1].toLowerCase();
   const landing = { 'zh-cn': '/anniversary/', 'zh-tw': '/zh-tw/anniversary/', en: '/en/anniversary/' }[lang];

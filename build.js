@@ -50,6 +50,8 @@ const LANG_CONFIG = {
   'en': { dir: 'data/en', outPrefix: 'en/', hreflang: 'en', label: 'English' },
 };
 
+// Static pages carry an explicit `updated` date: file mtimes are checkout
+// times in a fresh clone and must never become sitemap lastmod values.
 const staticPages = [
   ...Object.values(LANG_CONFIG).map(({ outPrefix, hreflang }) => ({
     loc: `/${outPrefix}anniversary/`,
@@ -57,12 +59,21 @@ const staticPages = [
     language: hreflang,
     priority: '0.8',
     changefreq: 'weekly',
+    updated: '2026-12-20',
   })),
-  { loc: '/', file: './public/index.html', priority: '1.0', changefreq: 'weekly' },
-  { loc: '/about/', file: './public/about/index.html', priority: '0.8', changefreq: 'monthly' },
-  { loc: '/yuyue/', file: './public/yuyue/index.html', priority: '0.9', changefreq: 'monthly' },
-  { loc: '/zh-tw/', file: './public/zh-tw/index.html', priority: '1.0', changefreq: 'weekly' },
-  { loc: '/en/', file: './public/en/index.html', priority: '1.0', changefreq: 'weekly' },
+  { loc: '/', file: './public/index.html', language: 'zh-Hans', priority: '1.0', changefreq: 'weekly', updated: '2026-12-28' },
+  { loc: '/about/', file: './public/about/index.html', language: 'zh-Hans', priority: '0.8', changefreq: 'monthly', updated: '2026-12-28' },
+  { loc: '/yuyue/', file: './public/yuyue/index.html', language: 'zh-Hans', priority: '0.9', changefreq: 'monthly', updated: '2026-12-28' },
+  { loc: '/zh-tw/', file: './public/zh-tw/index.html', language: 'zh-Hant', priority: '1.0', changefreq: 'weekly', updated: '2026-12-28' },
+  { loc: '/zh-tw/about/', file: './public/zh-tw/about/index.html', language: 'zh-Hant', priority: '0.8', changefreq: 'monthly', updated: '2026-12-28' },
+  { loc: '/zh-tw/yuyue/', file: './public/zh-tw/yuyue/index.html', language: 'zh-Hant', priority: '0.9', changefreq: 'monthly', updated: '2026-12-28' },
+  { loc: '/en/', file: './public/en/index.html', language: 'en', priority: '1.0', changefreq: 'weekly', updated: '2026-12-28' },
+  { loc: '/privacy/', file: './public/privacy/index.html', language: 'zh-Hans', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
+  { loc: '/terms/', file: './public/terms/index.html', language: 'zh-Hans', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
+  { loc: '/zh-tw/privacy/', file: './public/zh-tw/privacy/index.html', language: 'zh-Hant', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
+  { loc: '/zh-tw/terms/', file: './public/zh-tw/terms/index.html', language: 'zh-Hant', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
+  { loc: '/en/privacy/', file: './public/en/privacy/index.html', language: 'en', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
+  { loc: '/en/terms/', file: './public/en/terms/index.html', language: 'en', priority: '0.3', changefreq: 'yearly', updated: '2026-12-28' },
 ];
 
 const stalePaths = [
@@ -191,6 +202,7 @@ function writePageRepresentations() {
       } else if (entry.name.endsWith('.html')) {
         const file = path.relative(PUBLIC_DIR, fullPath).split(path.sep).join('/');
         if (file === 'anniversary/watch/index.html' || file === 'anniversary/thanks/index.html') return;
+        if (file === '404.html') return;
         const original = fs.readFileSync(fullPath, 'utf-8');
         const html = withoutBanner(original);
         const rendered = placeBanner(html, file);
@@ -461,6 +473,8 @@ function writeAgentResources() {
     '/zhong-sheng-ji-pian-ju-bian-bie/',
     '/videos/',
     '/zh-tw/',
+    '/zh-tw/about/',
+    '/zh-tw/yuyue/',
     '/en/',
     '/en/yuyue/',
     '/en/about/',
@@ -540,11 +554,9 @@ function getLastmod(data, filePath) {
 
   if (candidates.length > 0) return String(candidates[0]).slice(0, 10);
 
-  if (fs.existsSync(filePath)) {
-    return fs.statSync(filePath).mtime.toISOString().slice(0, 10);
-  }
-
-  return new Date().toISOString().slice(0, 10);
+  // No declared date: fail loudly instead of inventing a lastmod from the
+  // checkout mtime or today's date. Add schema.dateModified to the data file.
+  throw new Error('Missing schema dateModified/datePublished/uploadDate in ' + filePath);
 }
 
 function extractFaqItems(schema) {
@@ -740,8 +752,8 @@ function sitemapEntry(page) {
     </video:video>`).join('');
 
   return `  <url>
-    <loc>${BASE_URL}${page.loc}</loc>
-    <lastmod>${page.lastmod}</lastmod>
+    <loc>${BASE_URL}${page.loc}</loc>${page.lastmod ? `
+    <lastmod>${page.lastmod}</lastmod>` : ''}
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>${videoXml}
   </url>`;
@@ -769,14 +781,14 @@ function build() {
       const meta = htmlMeta(page.file);
       pages.push({
         ...page,
-        lastmod: fs.statSync(page.file).mtime.toISOString().slice(0, 10),
+        lastmod: page.updated,
       });
       contentEntries.push({
-        language: page.language || (page.loc === '/en/' ? 'en' : page.loc === '/zh-tw/' ? 'zh-Hant' : 'zh-Hans'),
+        language: page.language,
         title: meta.title,
         description: meta.description,
         url: `${BASE_URL}${page.loc}`,
-        updated: fs.statSync(page.file).mtime.toISOString().slice(0, 10),
+        updated: page.updated,
       });
     }
   });
@@ -827,7 +839,6 @@ function build() {
       title: stripHtml(record.h1 || record.metaTitle),
       description: stripHtml(record.heroSub || record.metaDescription),
     }));
-  const videoTemplateLastmod = fs.statSync('./templates/page-video.html').mtime.toISOString().slice(0, 10);
 
   videoRecords.forEach(({ filePath, rawData }) => {
     const coverId = rawData.mainVideoId || rawData.videoGrid?.[0]?.videoId;
@@ -905,7 +916,7 @@ function build() {
 
     pages.push({
       loc,
-      lastmod: [getLastmod(rawData, filePath), videoTemplateLastmod].sort().pop(),
+      lastmod: getLastmod(rawData, filePath),
       priority: data.slug === 'videos' ? '0.8' : '0.7',
       changefreq: 'monthly',
       videos: data.mainVideoId ? [{
