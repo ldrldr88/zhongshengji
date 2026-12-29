@@ -1,8 +1,8 @@
 {
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
-  "generatedAt": "2026-12-28T00:00:00.000Z",
-  "total": 115,
+  "generatedAt": "2026-12-29T00:00:00.000Z",
+  "total": 124,
   "entries": [
     {
       "language": "zh-Hans",
@@ -125,6 +125,13 @@
     },
     {
       "language": "zh-Hans",
+      "title": "海外做种生基要邮寄什么？个人物品隐私与跨境寄送风险说明",
+      "description": "海外客户做种生基通常无需亲临台湾，但要按书面清单邮寄个人物品。本文说明寄送前要确认的清单、隐私处理、跨境法规与承运限制，以及哪些东西不要寄。",
+      "url": "https://www.zhongshengji.vip/haiwai-youji-wupin-yinsi-fengxian-zhong-sheng-ji/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "zh-Hans",
       "title": "种生基与健康调理：传统说法、医疗边界与核实清单",
       "description": "种生基与健康调理属于传统文化话题，不能证明医疗效果。本文说明医疗边界、生物样本安全和付款前核实事项。",
       "url": "https://www.zhongshengji.vip/jiankang-tiaoli-zhong-sheng-ji/",
@@ -174,6 +181,13 @@
     },
     {
       "language": "zh-Hans",
+      "title": "种生基订金1万元能退吗？取消、延期与退款付款前核对清单",
+      "description": "种生基预约订金人民币1万元，两个方案相同。取消、延期与退款以付款前书面约定为准，本文列出付款前要问清的订金用途、可退金额、改期次数与尾款节点。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-dingjin-tuikuan-gaiqi/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "zh-Hans",
       "title": "种生基多久见效？没有统一时间表·观察方法与核实清单",
       "description": "种生基没有可保证的统一见效时间。本文说明如何记录个人情况、区分相关与因果，并核实流程、人民币费用和交付边界。",
       "url": "https://www.zhongshengji.vip/zhong-sheng-ji-duojiu-jian-xiao/",
@@ -192,6 +206,13 @@
       "description": "介绍种生基在传统文化中与事业、财富、健康和家庭有关的说法及现实边界；仪式不保证结果。人民币价格和流程付款前应书面确认。",
       "url": "https://www.zhongshengji.vip/zhong-sheng-ji-gai-yun-cai-guan-shou/",
       "updated": "2026-12-17"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "种生基共享穴位和独享穴位有什么区别？7.2万与50万方案怎么选",
+      "description": "势能突破计划人民币7.2万元为10至12人共享穴位、服务期限5年、无需亲临台湾；终身势能布局50万元为独享穴位、需本人到场。本文按期限、到场、升级与预算逐项对比。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-gongxiang-xuewei-yu-duxiang/",
+      "updated": "2026-12-29"
     },
     {
       "language": "zh-Hans",
@@ -279,6 +300,13 @@
     },
     {
       "language": "zh-Hant",
+      "title": "海外做種生基要寄什麼？個人物品隱私與跨境寄送風險說明",
+      "description": "海外客戶做種生基通常無需親臨臺灣，但要依書面清單寄送個人物品。本文說明寄送前要確認的清單、隱私處理、跨境法規與承運限制，以及哪些東西不要寄。",
+      "url": "https://www.zhongshengji.vip/zh-tw/haiwai-youji-wupin-yinsi-fengxian-zhong-sheng-ji/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "zh-Hant",
       "title": "種生基與健康調理：傳統說法、醫療邊界與核實清單",
       "description": "種生基與健康調理屬於傳統文化話題，不能證明醫療效果。本文說明醫療邊界、生物樣本安全和付款前核實事項。",
       "url": "https://www.zhongshengji.vip/zh-tw/jiankang-tiaoli-zhong-sheng-ji/",
@@ -328,6 +356,13 @@
     },
     {
       "language": "zh-Hant",
+      "title": "種生基訂金1萬元可以退嗎？取消、延期與退款的書面確認重點",
+      "description": "種生基預約訂金人民幣1萬元，兩個方案相同。取消、延期與退款以付款前書面約定為準，本文整理付款前要確認的訂金用途、可退金額、改期與尾款節點。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-dingjin-tuikuan-gaiqi/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "zh-Hant",
       "title": "種生基多久見效？沒有統一時程·觀察方法與核實清單",
       "description": "種生基沒有可保證的統一見效時間。本文說明如何記錄個人情況、區分相關與因果，並核實流程、人民幣費用和交付邊界。",
       "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-duojiu-jian-xiao/",
@@ -346,6 +381,13 @@
       "description": "介紹種生基在傳統文化中與事業、財富、健康和家庭有關的說法及現實邊界；儀式不保證結果。人民幣價格和流程付款前應書面確認。",
       "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-gai-yun-cai-guan-shou/",
       "updated": "2026-12-17"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "種生基共享穴位和獨享穴位有什麼區別？7.2萬與50萬方案怎麼選",
+      "description": "勢能突破計劃人民幣7.2萬元為10至12人共享穴位、服務期限5年、無需親臨臺灣；終身勢能佈局50萬元為獨享穴位、需本人到場。本文依期限、到場、升級與預算逐項對比。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-gongxiang-xuewei-yu-duxiang/",
+      "updated": "2026-12-29"
     },
     {
       "language": "zh-Hant",
@@ -447,6 +489,20 @@
     },
     {
       "language": "en",
+      "title": "Mailing Personal Items for Sheng Ji from Overseas: Privacy and Customs Risks",
+      "description": "Overseas Sheng Ji clients usually do not travel to Taiwan, but personal items are posted against a written list. What to confirm about privacy, customs rules and carrier limits first.",
+      "url": "https://www.zhongshengji.vip/en/mailing-personal-items-overseas-sheng-ji-privacy/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "en",
+      "title": "Shared vs Private Sheng Ji Plot: RMB 72,000 or RMB 500,000?",
+      "description": "The RMB 72,000 Momentum Breakthrough Plan uses a plot shared by 10 to 12 people for 5 years, with no trip to Taiwan. The RMB 500,000 Lifetime Plan is a private plot with attendance in person. How to choose.",
+      "url": "https://www.zhongshengji.vip/en/shared-vs-private-sheng-ji-plot/",
+      "updated": "2026-12-29"
+    },
+    {
+      "language": "en",
       "title": "Sheng Ji Before Major Decisions: Due Diligence and Limits",
       "description": "Considering Sheng Ji before a major bid, IPO or acquisition? Review written service terms and keep business decisions grounded in professional evidence.",
       "url": "https://www.zhongshengji.vip/en/sheng-ji-before-major-decisions/",
@@ -465,6 +521,13 @@
       "description": "Learn how to verify celebrity stories about Sheng Ji and tell public statements and original reporting apart from rumor.",
       "url": "https://www.zhongshengji.vip/en/sheng-ji-celebrity-cases/",
       "updated": "2026-09-22"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji Deposit: Cancellation, Rescheduling and Refund Terms",
+      "description": "The Sheng Ji booking deposit is RMB 10,000 for either plan. Cancellation, rescheduling and refunds follow the written terms agreed before payment. Here is what to confirm first.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-deposit-cancellation-refund/",
+      "updated": "2026-12-29"
     },
     {
       "language": "en",
