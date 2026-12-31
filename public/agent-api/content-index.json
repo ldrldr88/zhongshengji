@@ -1,8 +1,8 @@
 {
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
-  "generatedAt": "2026-12-30T00:00:00.000Z",
-  "total": 133,
+  "generatedAt": "2026-12-31T00:00:00.000Z",
+  "total": 142,
   "entries": [
     {
       "language": "zh-Hans",
@@ -293,6 +293,27 @@
     },
     {
       "language": "zh-Hans",
+      "title": "种生基和补财库的区别：祈福法会与种生基怎么选？频率、费用与防骗",
+      "description": "种生基与补财库（补财库法会、祈福法会）有什么区别？补财库以疏文仪式表达祈愿、按次或按年；种生基以个人物品与穴位为载体，共享7.2万元5年、独享50万元终身。两者都不保证财富结果，叠加购买前先核实。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-yu-bucaiku-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "种生基和点灯的区别：光明灯、太岁灯与种生基怎么选？费用与期限对比",
+      "description": "种生基与点灯（光明灯、太岁灯、财神灯）有什么区别？从仪式对象、载体、期限、费用与参与方式逐项对比：点灯按年在庙续点，种生基7.2万元共享5年、50万元独享终身。本站不承诺运势结果，付款前先核实。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-yu-diandeng-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "种生基和寿坟的区别：预建墓穴与生前仪式怎么分？土地、费用与风险",
+      "description": "种生基与寿坟（生基墓、预先修建墓穴）有什么区别？寿坟涉及墓地使用权、当地法规与长期维护；种生基是生前仪式服务，共享7.2万元5年、独享50万元终身，不等同购买墓地产权。本站不承诺延寿或运势结果。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-yu-shoufen-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hans",
       "title": "种生基和阴宅风水的区别·活人墓与阴宅的核心差异",
       "description": "种生基是为活人立生基借地气改运，阴宅风水是为亡者选穴福荫后代，两者目标不同、受益主体不同、见效时间不同。台湾林氏三代传承，微信NSDG521咨询梁东荣先生。",
       "url": "https://www.zhongshengji.vip/zhong-sheng-ji-yu-yinzhai-fengshui-qubie/",
@@ -489,6 +510,27 @@
     },
     {
       "language": "zh-Hant",
+      "title": "種生基跟補財庫的差別：祈福法會與種生基怎麼選？頻率、費用與防騙",
+      "description": "種生基與補財庫（補財庫法會、祈福法會）有什麼區別？補財庫以疏文儀式表達祈願、按次或按年；種生基以個人物品與穴位為載體，共享7.2萬元5年、獨享50萬元終身。兩者都不保證財富結果，疊加購買前先核實。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-yu-bucaiku-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "種生基跟點燈的差別：光明燈、太歲燈與種生基怎麼選？費用與期限對照",
+      "description": "種生基與點燈（光明燈、太歲燈、財神燈）有什麼區別？從儀式物件、載體、期限、費用與參與方式逐項對比：點燈按年在廟續點，種生基7.2萬元共享5年、50萬元獨享終身。本站不承諾運勢結果，付款前先核實。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-yu-diandeng-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "種生基跟壽墳的差別：預建墓穴與生前儀式怎麼分？土地、費用與風險",
+      "description": "種生基與壽墳（生基墓、預先修建墓穴）有什麼區別？壽墳涉及墓地使用權、當地法規與長期維護；種生基是生前儀式服務，共享7.2萬元5年、獨享50萬元終身，不等同購買墓地產權。本站不承諾延壽或運勢結果。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-yu-shoufen-qubie/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "zh-Hant",
       "title": "種生基和陰宅風水的區別·活人墓與陰宅的核心差異",
       "description": "說明種生基與陰宅風水在儀式對象、安置物、服務流程和法律核實上的差異；相關作用屬於傳統文化解釋，不承諾結果。微信NSDG521諮詢。",
       "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-yu-yinzhai-fengshui-qubie/",
@@ -682,6 +724,27 @@
       "description": "Compare Sheng Ji and traditional Yin Zhai Feng Shui: who benefits, how fast effects are expected, and how each uses dragon veins.",
       "url": "https://www.zhongshengji.vip/en/sheng-ji-vs-feng-shui/",
       "updated": "2026-09-29"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji vs Pre-Need Burial Plot (Shou Fen): Land Rights, Cost and Risks Compared",
+      "description": "How does Zhong Sheng Ji differ from a shou fen longevity tomb built in advance? A burial plot involves use rights, local funeral law and decades of maintenance; Sheng Ji is a living ritual service — RMB 72,000 shared for 5 years, RMB 500,000 private for life — not a land purchase. No longevity or fortune outcome is promised.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-vs-pre-need-burial-plot/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji vs Temple Lamp Lighting: Brightness Lamp, Tai Sui Lamp and Cost Compared",
+      "description": "How does Zhong Sheng Ji differ from temple lamp lighting (brightness lamp, Tai Sui lamp, wealth lamp)? Carrier, term, cost and participation compared: lamps renew yearly in a temple; Sheng Ji is RMB 72,000 shared for 5 years or RMB 500,000 private for life. No outcome is promised.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-vs-temple-lamp-lighting/",
+      "updated": "2026-12-31"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji vs Bu Cai Ku Wealth-Replenishing Ritual: Frequency, Cost and Scam Checks",
+      "description": "How does Zhong Sheng Ji differ from bu cai ku, the wealth-replenishing blessing ceremony? Bu cai ku expresses wishes through a ceremony, per session or yearly; Sheng Ji uses personal items and a plot — RMB 72,000 shared for 5 years, RMB 500,000 private for life. Neither guarantees financial results.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-vs-wealth-replenishing-ritual/",
+      "updated": "2026-12-31"
     },
     {
       "language": "en",
