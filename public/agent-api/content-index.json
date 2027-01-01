@@ -1,8 +1,8 @@
 {
   "name": "种生基网站公开内容索引",
   "description": "用于搜索和引用本站已公开文章。内容属于传统文化资料，不构成医疗、财务或结果保证。",
-  "generatedAt": "2026-12-31T00:00:00.000Z",
-  "total": 142,
+  "generatedAt": "2027-01-01T00:00:00.000Z",
+  "total": 151,
   "entries": [
     {
       "language": "zh-Hans",
@@ -223,6 +223,13 @@
     },
     {
       "language": "zh-Hans",
+      "title": "种生基有没有副作用？身体、心理、财务与隐私风险完整说明",
+      "description": "种生基有没有副作用、会不会伤身或影响家人？本文配合站上视频逐项拆解身体、心理、财务、隐私四类现实风险，并给出参加前核实清单。本站不承诺健康、财富或运势结果，身体不适请先就医。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-fuzuoyong-fengxian/",
+      "updated": "2027-01-01"
+    },
+    {
+      "language": "zh-Hans",
       "title": "种生基改运说法全解：九类传统祈愿与现实边界",
       "description": "介绍种生基在传统文化中与事业、财富、健康和家庭有关的说法及现实边界；仪式不保证结果。人民币价格和流程付款前应书面确认。",
       "url": "https://www.zhongshengji.vip/zhong-sheng-ji-gai-yun-cai-guan-shou/",
@@ -248,6 +255,20 @@
       "description": "种生基的主要代价包括人民币7.2万或50万元费用、时间、隐私和机会成本；常见风险来自收费不清、材料处理不当、轻信结果承诺或延误现实问题。本文列明5项边界。",
       "url": "https://www.zhongshengji.vip/zhong-sheng-ji-jinji-zhuyishi/",
       "updated": "2026-10-18"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "种生基可以种几次？续期、升级与重复参加的费用与判断标准",
+      "description": "种生基能种几次、间隔多久、到期要不要续？本文配合站上视频拆解续期、升级、重复参加三种情况的费用与判断标准。本站不承诺运势结果，不以次数制造焦虑。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-ke-yi-zhong-ji-ci/",
+      "updated": "2027-01-01"
+    },
+    {
+      "language": "zh-Hans",
+      "title": "多大年纪可以种生基？年轻人、未成年人与年长者分别怎么判断",
+      "description": "几岁可以开始种生基？老人、年轻人、未成年人分别要注意什么？本文配合站上视频说明年龄判断标准：本人意愿、家庭沟通、预算与健康管理优先，本站不承诺延寿或运势结果。",
+      "url": "https://www.zhongshengji.vip/zhong-sheng-ji-nianling-xianzhi/",
+      "updated": "2027-01-01"
     },
     {
       "language": "zh-Hans",
@@ -440,6 +461,13 @@
     },
     {
       "language": "zh-Hant",
+      "title": "種生基有沒有副作用？身體、心理、財務與隱私風險完整說明",
+      "description": "種生基有沒有副作用、會不會傷身或影響家人？本文配合站上影片逐項拆解身體、心理、財務、隱私四類現實風險，並提供參加前查核清單。本站不承諾健康、財富或運勢結果，身體不適請先就醫。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-fuzuoyong-fengxian/",
+      "updated": "2027-01-01"
+    },
+    {
+      "language": "zh-Hant",
       "title": "種生基改運說法全解：九類傳統祈願與現實邊界",
       "description": "介紹種生基在傳統文化中與事業、財富、健康和家庭有關的說法及現實邊界；儀式不保證結果。人民幣價格和流程付款前應書面確認。",
       "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-gai-yun-cai-guan-shou/",
@@ -465,6 +493,20 @@
       "description": "種生基的主要代價包括人民幣7.2萬或50萬元費用、時間、私隱和機會成本；常見風險來自收費不清、材料處理不當、輕信結果承諾或延誤現實問題。本文列明5項邊界。",
       "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-jinji-zhuyishi/",
       "updated": "2026-10-18"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "種生基可以種幾次？續期、升級與重複參加的費用與判斷標準",
+      "description": "種生基能種幾次、間隔多久、到期要不要續？本文配合站上影片拆解續期、升級、重複參加三種情況的費用與判斷標準。本站不承諾運勢結果，不以次數製造焦慮。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-ke-yi-zhong-ji-ci/",
+      "updated": "2027-01-01"
+    },
+    {
+      "language": "zh-Hant",
+      "title": "多大年紀可以種生基？年輕人、未成年人與年長者分別怎麼判斷",
+      "description": "幾歲可以開始種生基？老人、年輕人、未成年人分別要注意什麼？本文配合站上影片說明年齡判斷標準：本人意願、家庭溝通、預算與健康管理優先，本站不承諾延壽或運勢結果。",
+      "url": "https://www.zhongshengji.vip/zh-tw/zhong-sheng-ji-nianling-xianzhi/",
+      "updated": "2027-01-01"
     },
     {
       "language": "zh-Hant",
@@ -566,6 +608,13 @@
     },
     {
       "language": "en",
+      "title": "How Many Times Can You Do Sheng Ji? Renewal, Upgrade and Repeat Participation",
+      "description": "How many times can you do Zhong Sheng Ji, at what interval, and should you renew at expiry? Paired with the video on this site, this guide separates renewal, upgrade and repeat participation, with costs and decision criteria. No fortune outcome is promised.",
+      "url": "https://www.zhongshengji.vip/en/how-many-times-can-you-do-sheng-ji/",
+      "updated": "2027-01-01"
+    },
+    {
+      "language": "en",
       "title": "How to Do Sheng Ji: 2-Day Ritual Process",
       "description": "A clear step-by-step guide to the 2-day Sheng Ji ritual process, from booking and item preparation to the Taiwan dragon vein ceremony.",
       "url": "https://www.zhongshengji.vip/en/how-to-do-sheng-ji/",
@@ -584,6 +633,13 @@
       "description": "The RMB 72,000 Momentum Breakthrough Plan uses a plot shared by 10 to 12 people for 5 years, with no trip to Taiwan. The RMB 500,000 Lifetime Plan is a private plot with attendance in person. How to choose.",
       "url": "https://www.zhongshengji.vip/en/shared-vs-private-sheng-ji-plot/",
       "updated": "2026-12-29"
+    },
+    {
+      "language": "en",
+      "title": "Sheng Ji Age Limit: How Younger, Older and Minor Participants Should Decide",
+      "description": "How old do you need to be for Zhong Sheng Ji? What should younger adults, seniors and parents of minors consider? Paired with the video on this site, this guide sets out the criteria: personal willingness, family agreement, budget and health first. No longevity or fortune outcome is promised.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-age-limit-who-can-do-it/",
+      "updated": "2027-01-01"
     },
     {
       "language": "en",
@@ -703,6 +759,13 @@
       "description": "Before paying, confirm the official contact, service plan, process records, RMB pricing, personal-material handling, delivery, rescheduling and refund terms.",
       "url": "https://www.zhongshengji.vip/en/sheng-ji-risks-scam-warning/",
       "updated": "2026-12-17"
+    },
+    {
+      "language": "en",
+      "title": "Does Sheng Ji Have Side Effects? Physical, Mental, Financial and Privacy Risks",
+      "description": "Does Zhong Sheng Ji have side effects, or affect your family? Paired with the video on this site, this guide breaks down four practical risks — physical, mental, financial and privacy — with a pre-payment checklist. No health, wealth or fortune outcome is promised.",
+      "url": "https://www.zhongshengji.vip/en/sheng-ji-side-effects-risks/",
+      "updated": "2027-01-01"
     },
     {
       "language": "en",
